@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Alquiz</string>
+    <string name="leaderboard_title" translatable="false">Tabela e garave</string>
+    <string name="leaderboard_open" translatable="false">Hap tabelën e garave</string>
+    <string name="leaderboard_back" translatable="false">Kthehu</string>
+    <string name="leaderboard_all" translatable="false">Të gjitha</string>
+    <string name="leaderboard_empty" translatable="false">Ende nuk ka lojtarë në tabelë. Fito XP për të qenë i pari!</string>
+    <string name="leaderboard_offline" translatable="false">Nuk ka internet. Po shfaqet renditja e ruajtur.</string>
+    <string name="leaderboard_error" translatable="false">Tabela nuk u ngarkua. Kontrollo internetin dhe provo përsëri.</string>
+    <string name="leaderboard_you" translatable="false">Ti</string>
+    <string name="leaderboard_xp" translatable="false">%1$,d XP</string>
+    <string name="leaderboard_play_hint" translatable="false">Fito XP për të hyrë në tabelë.</string>
+    <string name="leaderboard_change_nickname" translatable="false">Ndrysho nofkën</string>
+    <string name="leaderboard_save" translatable="false">Ruaj</string>
+    <string name="leaderboard_cancel" translatable="false">Anulo</string>
+
+    <string name="nickname_error_too_short" translatable="false">Nofka është shumë e shkurtër</string>
+    <string name="nickname_error_too_long" translatable="false">Nofka është shumë e gjatë</string>
+    <string name="nickname_error_invalid_chars" translatable="false">Karaktere të pavlefshme</string>
+    <string name="nickname_error_not_allowed" translatable="false">Kjo nofkë nuk lejohet</string>
+    <string name="nickname_hint" translatable="false">Shkruaj nofkën…</string>
+    <string name="nickname_title" translatable="false">Zgjidh Nofkën</string>
+    <string name="nickname_subtitle" translatable="false">Si dëshiron të njihesh në tabelën e garave?</string>
+    <string name="nickname_suggest" translatable="false">Sugjero emër</string>
+    <string name="nickname_start" translatable="false">Fillo</string>
+    <string name="fifty_ad_title" translatable="false">Përdor 50/50 përsëri?</string>
+    <string name="fifty_ad_text" translatable="false">50/50 i parë në këtë nivel ishte falas. Për ta përdorur përsëri, shiko një video të shkurtër.</string>
+    <string name="fifty_ad_watch" translatable="false">Shiko videon</string>
+    <string name="fifty_ad_cancel" translatable="false">Anulo</string>
+    <string name="fifty_ad_unavailable" translatable="false">Reklama nuk është e disponueshme tani. Provo përsëri pas pak.</string>
+</resources>

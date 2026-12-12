@@ -1,0 +1,3820 @@
+{
+  "categories": [
+    {
+      "id": "teknologji",
+      "title": "Teknologji",
+      "emoji": "💻",
+      "description": "Kompjuterë, programim dhe bota digjitale",
+      "colorHex": "#7C4DFF",
+      "questions": [
+        {
+          "id": "tek_1",
+          "level": 1,
+          "text": "Çfarë do të thotë shkurtesa CPU?",
+          "options": [
+            "Central Processing Unit",
+            "Computer Personal Unit",
+            "Central Program Utility",
+            "Core Power Unit"
+          ],
+          "correctIndex": 0,
+          "explanation": "CPU është procesori, 'truri' i kompjuterit. Ai kryen udhëzimet e programeve dhe bën llogaritjet."
+        },
+        {
+          "id": "tek_2",
+          "level": 1,
+          "text": "Sa bit ka një bajt?",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+          ],
+          "correctIndex": 1,
+          "explanation": "Një bajt përbëhet nga 8 bit. Bit-i është njësia më e vogël e informacionit dhe ka vlerën 0 ose 1."
+        },
+        {
+          "id": "tek_3",
+          "level": 1,
+          "text": "Cila nga këto është gjuhë programimi e përdorur zyrtarisht për aplikacionet Android?",
+          "options": [
+            "Swift",
+            "Kotlin",
+            "Ruby",
+            "Pascal"
+          ],
+          "correctIndex": 1,
+          "explanation": "Google e shpalli Kotlin gjuhën e preferuar për Android në vitin 2019. Swift përdoret kryesisht për iOS."
+        },
+        {
+          "id": "tek_4",
+          "level": 1,
+          "text": "Çfarë bën shkurtesa 'URL' në internet?",
+          "options": [
+            "Përcakton adresën e një burimi në web",
+            "Rrit shpejtësinë e shkarkimit",
+            "Fshin cookies nga shfletuesi",
+            "Përkthen faqet në shqip"
+          ],
+          "correctIndex": 0,
+          "explanation": "URL (Uniform Resource Locator) është adresa e plotë e një faqeje ose skedari në internet."
+        },
+        {
+          "id": "tek_5",
+          "level": 2,
+          "text": "Cila nga këto është sistem operativ?",
+          "options": [
+            "Chrome",
+            "Python",
+            "Linux",
+            "HTML"
+          ],
+          "correctIndex": 2,
+          "explanation": "Linux është sistem operativ. Chrome është shfletues, Python është gjuhë programimi dhe HTML është gjuhë shënjimi për faqet web."
+        },
+        {
+          "id": "tek_6",
+          "level": 2,
+          "text": "Çfarë është RAM-i në një kompjuter?",
+          "options": [
+            "Memorie e përhershme për skedarët",
+            "Karta grafike",
+            "Memorie e përkohshme dhe e shpejtë për programet që po punojnë",
+            "Burimi i rrymës"
+          ],
+          "correctIndex": 2,
+          "explanation": "RAM-i ruan përkohësisht të dhënat që po përdoren. Kur fiket kompjuteri, përmbajtja e tij fshihet."
+        },
+        {
+          "id": "tek_7",
+          "level": 2,
+          "text": "Cila nga këto NUK është bazë të dhënash?",
+          "options": [
+            "SQLite",
+            "PostgreSQL",
+            "MongoDB",
+            "Figma"
+          ],
+          "correctIndex": 3,
+          "explanation": "Figma është mjet për dizajn ndërfaqesh (UI/UX), ndërsa SQLite, PostgreSQL dhe MongoDB janë sisteme bazash të dhënash."
+        },
+        {
+          "id": "tek_8",
+          "level": 2,
+          "text": "Çfarë detyre kryen kompilatori në programim?",
+          "options": [
+            "Përkthen kodin burimor në kod të ekzekutueshëm nga makina",
+            "Dizajnon ikonat e aplikacionit",
+            "Lidhet me serverin e internetit",
+            "Ngjesh fotot pa humbur cilësi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kompilatori kontrollon kodin e shkruar nga programuesi dhe e shndërron atë në udhëzime që i kupton procesori."
+        },
+        {
+          "id": "tek_9",
+          "level": 3,
+          "text": "Çfarë do të thotë shkurtesa HTML?",
+          "options": [
+            "HyperText Markup Language",
+            "High Tech Modern Language",
+            "HyperTransfer Machine Link",
+            "Home Tool Markup Level"
+          ],
+          "correctIndex": 0,
+          "explanation": "HTML është gjuha e shënjimit që përcakton strukturën e faqeve web: titujt, paragrafët, lidhjet dhe imazhet."
+        },
+        {
+          "id": "tek_10",
+          "level": 3,
+          "text": "Cili protokoll përdoret për lidhje të sigurta (të enkriptuara) në faqet web?",
+          "options": [
+            "HTTP",
+            "FTP",
+            "HTTPS",
+            "SMTP"
+          ],
+          "correctIndex": 2,
+          "explanation": "HTTPS është HTTP me enkriptim (TLS). Kështu të dhënat që dërgon, si fjalëkalimet, nuk lexohen lehtë nga të tjerët."
+        },
+        {
+          "id": "tek_11",
+          "level": 3,
+          "text": "Sa bajt ka 1 kilobajt (KB) në sistemin binar tradicional?",
+          "options": [
+            "1000",
+            "1024",
+            "512",
+            "2048"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kompjuterët numërojnë me fuqi të 2-it, ndaj 1 KB = 2^10 = 1024 bajt."
+        },
+        {
+          "id": "tek_12",
+          "level": 3,
+          "text": "Çfarë shënon kodi HTTP '404'?",
+          "options": [
+            "Kërkesa u krye me sukses",
+            "Burimi ose faqja nuk u gjet në server",
+            "Nuk ke leje qasjeje",
+            "Serveri është jashtë linje për mirëmbajtje"
+          ],
+          "correctIndex": 1,
+          "explanation": "Statusi HTTP 404 (Not Found) do të thotë se adresa e kërkuar nuk ekziston ose është zhvendosur në server."
+        },
+        {
+          "id": "tek_13",
+          "level": 4,
+          "text": "Çfarë është një API?",
+          "options": [
+            "Ndërfaqe që lejon dy programe të komunikojnë me njëri-tjetrin",
+            "Lloj procesori",
+            "Program për redaktimin e fotove",
+            "Kabllo rrjeti"
+          ],
+          "correctIndex": 0,
+          "explanation": "API (Application Programming Interface) përcakton si kërkojnë dhe marrin të dhëna programet nga njëri-tjetri."
+        },
+        {
+          "id": "tek_14",
+          "level": 4,
+          "text": "Cila gjuhë përdoret kryesisht për të stilizuar faqet web (ngjyra, shkronja, shtrirje)?",
+          "options": [
+            "SQL",
+            "CSS",
+            "Java",
+            "C++"
+          ],
+          "correctIndex": 1,
+          "explanation": "CSS (Cascading Style Sheets) kontrollon pamjen e faqes, ndërsa HTML ka të bëjë me strukturën."
+        },
+        {
+          "id": "tek_15",
+          "level": 4,
+          "text": "Për çfarë shërben Git?",
+          "options": [
+            "Për të ngjeshur skedarë",
+            "Për të kontrolluar versionet e kodit",
+            "Për të projektuar rrjete",
+            "Për të ndërtuar bazat e të dhënave"
+          ],
+          "correctIndex": 1,
+          "explanation": "Git ruan historikun e ndryshimeve në kod, ndaj mund të kthehesh te një version i vjetër dhe të punosh në ekip."
+        },
+        {
+          "id": "tek_16",
+          "level": 4,
+          "text": "Çfarë është adresa IP?",
+          "options": [
+            "Fjalëkalimi i ruterit",
+            "Identifikues numerik i një pajisjeje në rrjet",
+            "Emri i faqes web",
+            "Lloji i kabllos së rrjetit"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adresa IP është numri që identifikon një pajisje në rrjet dhe bën të mundur dërgimin e të dhënave tek ajo."
+        },
+        {
+          "id": "tek_17",
+          "level": 5,
+          "text": "Cila strukturë të dhënash punon sipas parimit LIFO (i fundit që hyn, i pari që del)?",
+          "options": [
+            "Stiva (Stack)",
+            "Radha (Queue)",
+            "Lista e lidhur",
+            "Tabela hash"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në stivë e merr gjithmonë elementin e fundit që ke shtuar, si një pirg pjatash."
+        },
+        {
+          "id": "tek_18",
+          "level": 5,
+          "text": "Çfarë është enkriptimi?",
+          "options": [
+            "Fshirja e të dhënave",
+            "Shndërrimi i të dhënave në formë të palexueshme pa çelës",
+            "Ngjeshja e fotove",
+            "Kopjimi i skedarëve"
+          ],
+          "correctIndex": 1,
+          "explanation": "Enkriptimi i mbron të dhënat: pa çelësin e duhur ato duken si karaktere të rastësishme."
+        },
+        {
+          "id": "tek_19",
+          "level": 5,
+          "text": "Cilën bazë numrash përdorin kompjuterët në nivelin më të ulët?",
+          "options": [
+            "Dhjetore (baza 10)",
+            "Binare (baza 2)",
+            "Oktale (baza 8)",
+            "Romake"
+          ],
+          "correctIndex": 1,
+          "explanation": "Qarqet elektronike kanë dy gjendje, ndezur dhe fikur, ndaj kompjuteri punon me 0 dhe 1."
+        },
+        {
+          "id": "tek_20",
+          "level": 5,
+          "text": "Çfarë është një 'bug' në programim?",
+          "options": [
+            "Virus i krijuar qëllimisht",
+            "Gabim në kod që shkakton sjellje të gabuar",
+            "Lloj i shfletuesit",
+            "Përditësim i sistemit"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bug është defekt në program. Procesi i gjetjes dhe rregullimit të tij quhet 'debugging'."
+        },
+        {
+          "id": "tek_21",
+          "level": 6,
+          "text": "Çfarë është 'machine learning' (mësimi i makinës)?",
+          "options": [
+            "Programim ku kompjuteri mëson nga të dhënat në vend të rregullave të shkruara dorazi",
+            "Montimi i pjesëve të kompjuterit",
+            "Lloj kabllo interneti",
+            "Përkthimi i faqeve web"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në machine learning modeli gjen vetë modele (pattern) te të dhënat, p.sh. për të njohur fotot ose zërin."
+        },
+        {
+          "id": "tek_22",
+          "level": 6,
+          "text": "Cili është kompleksiteti kohor i kërkimit binar në një listë të renditur me n elementë?",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(n²)",
+            "O(1)"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kërkimi binar e përgjysmon hapësirën e kërkimit në çdo hap, ndaj i duhen vetëm rreth log₂(n) hapa."
+        },
+        {
+          "id": "tek_23",
+          "level": 6,
+          "text": "Çfarë bën sistemi DNS?",
+          "options": [
+            "Enkripton lidhjen",
+            "Përkthen emrat e domeneve në adresa IP",
+            "Ngjesh faqet web",
+            "Mbron nga viruset"
+          ],
+          "correctIndex": 1,
+          "explanation": "DNS është 'libri i telefonit' i internetit: e kthen p.sh. një emër faqeje në adresën IP të serverit."
+        },
+        {
+          "id": "tek_24",
+          "level": 6,
+          "text": "Çfarë është 'phishing'?",
+          "options": [
+            "Mjet për shpejtësi interneti",
+            "Mashtrim për të vjedhur të dhëna përmes mesazheve ose faqeve të rreme",
+            "Lloj kompjuteri kuantik",
+            "Mënyrë për të ngjeshur skedarë"
+          ],
+          "correctIndex": 1,
+          "explanation": "Phishing përpiqet të të nxjerrë fjalëkalime ose të dhëna bankare duke u dukur si një shërbim i besuar."
+        },
+        {
+          "id": "tek_25",
+          "level": 1,
+          "text": "Cila pajisje përdoret për të lëvizur kursorin në ekranin e kompjuterit?",
+          "options": [
+            "Tastiera",
+            "Maus",
+            "Monitori",
+            "Printeri"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mausi lëviz kursorin dhe të lejon të klikosh mbi elementet e ekranit."
+        },
+        {
+          "id": "tek_26",
+          "level": 1,
+          "text": "Cili nga këta është shfletues interneti?",
+          "options": [
+            "Windows",
+            "Firefox",
+            "Excel",
+            "Photoshop"
+          ],
+          "correctIndex": 1,
+          "explanation": "Firefox është shfletues web, si Chrome, Edge dhe Safari. Windows është sistem operativ."
+        },
+        {
+          "id": "tek_27",
+          "level": 2,
+          "text": "Çfarë do të thotë 'cloud' (reja) në teknologji?",
+          "options": [
+            "Ruajtja e të dhënave dhe shërbimeve në serverë përmes internetit",
+            "Një lloj moti për satelitët",
+            "Një program për foto",
+            "Një kabllo e re rrjeti"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cloud do të thotë që skedarët dhe programet gjenden në serverë të largët dhe i hap nga çdo pajisje me internet."
+        },
+        {
+          "id": "tek_28",
+          "level": 2,
+          "text": "Cili është një fjalëkalim i fortë?",
+          "options": [
+            "Emri yt",
+            "123456",
+            "Kombinim i gjatë shkronjash, numrash dhe simbolesh",
+            "Data e lindjes"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sa më i gjatë dhe më i larmishëm të jetë fjalëkalimi, aq më vështirë gjendet nga të tjerët."
+        },
+        {
+          "id": "tek_29",
+          "level": 3,
+          "text": "Çfarë është një SSD?",
+          "options": [
+            "Disk i shpejtë ruajtjeje pa pjesë lëvizëse",
+            "Lloj kamere",
+            "Kartë zëri",
+            "Ekran me prekje"
+          ],
+          "correctIndex": 0,
+          "explanation": "SSD ruan të dhënat në çipa memorieje dhe është shumë më i shpejtë se disku i vjetër mekanik (HDD)."
+        },
+        {
+          "id": "tek_30",
+          "level": 3,
+          "text": "Cili sistem operativ përdoret në iPhone?",
+          "options": [
+            "Android",
+            "iOS",
+            "Windows",
+            "Linux"
+          ],
+          "correctIndex": 1,
+          "explanation": "iOS është sistemi operativ i Apple për iPhone."
+        },
+        {
+          "id": "tek_31",
+          "level": 4,
+          "text": "Çfarë bën një 'firewall'?",
+          "options": [
+            "Filtron trafikun e rrjetit dhe bllokon lidhjet e dyshimta",
+            "Rrit shpejtësinë e kompjuterit",
+            "Fshin skedarët e vjetër",
+            "Përkthen faqet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Firewall-i vendos rregulla se çfarë trafiku lejohet të hyjë ose të dalë nga rrjeti."
+        },
+        {
+          "id": "tek_32",
+          "level": 4,
+          "text": "Çfarë do të thotë 'open source' (kod i hapur)?",
+          "options": [
+            "Kodi i programit është publik dhe mund të shihet e modifikohet",
+            "Programi është falas gjithmonë",
+            "Programi nuk ka fjalëkalim",
+            "Programi punon vetëm në internet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në projektet open source, kushdo mund të lexojë kodin burimor dhe sipas licencës të kontribuojë."
+        },
+        {
+          "id": "tek_33",
+          "level": 5,
+          "text": "Çfarë është rekursioni në programim?",
+          "options": [
+            "Funksion që e thërret vetveten",
+            "Lloj i kompilatorit",
+            "Mënyrë ngjeshjeje",
+            "Gabim i rrjetit"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në rekursion një funksion e zgjidh problemin duke thirrur versionin më të vogël të vetvetes deri te një rast bazë."
+        },
+        {
+          "id": "tek_34",
+          "level": 5,
+          "text": "Çfarë është një algoritëm?",
+          "options": [
+            "Varg hapash të qartë për zgjidhjen e një problemi",
+            "Një lloj kablloje",
+            "Një faqe web",
+            "Një procesor"
+          ],
+          "correctIndex": 0,
+          "explanation": "Algoritmi është receta e programuesit: hapa të saktë që çojnë te rezultati i kërkuar."
+        },
+        {
+          "id": "tek_35",
+          "level": 6,
+          "text": "Çfarë është 'blockchain'?",
+          "options": [
+            "Regjistër i shpërndarë ku bllokat e të dhënave janë të lidhura me njëri-tjetrin",
+            "Lloj procesori",
+            "Program për foto",
+            "Rrjet kabllor"
+          ],
+          "correctIndex": 0,
+          "explanation": "Blockchain ruan transaksionet në blloqe të ndërlidhura dhe të vështira për t'u ndryshuar pa u vënë re."
+        },
+        {
+          "id": "tek_36",
+          "level": 6,
+          "text": "Çfarë bën 'garbage collector' në disa gjuhë programimi?",
+          "options": [
+            "Liron automatikisht memorien që nuk përdoret më",
+            "Fshin skedarët e përdoruesit",
+            "Përkthen kodin",
+            "Bllokon viruset"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në gjuhë si Java dhe Kotlin ai pastron objektet e papërdorura, që programuesi mos ta bëjë vetë."
+        }
+      ]
+    },
+    {
+      "id": "sport",
+      "title": "Sport",
+      "emoji": "⚽",
+      "description": "Futboll, basketboll, olimpiada dhe më shumë",
+      "colorHex": "#00E676",
+      "questions": [
+        {
+          "id": "spo_1",
+          "level": 1,
+          "text": "Sa lojtarë ka një ekip futbolli në fushë gjatë ndeshjes (përfshirë portierin)?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "Çdo ekip luan me 11 lojtarë në fushë, një prej të cilëve është portieri."
+        },
+        {
+          "id": "spo_2",
+          "level": 1,
+          "text": "Në cilin qytet u mbajtën Lojërat Olimpike të verës, të shtyra për vitin 2021?",
+          "options": [
+            "Pekin",
+            "Tokio",
+            "Rio de Zhaneiro",
+            "Londër"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lojërat e Tokios 2020 u shtynë një vit për shkak të pandemisë dhe u zhvilluan në verën e 2021."
+        },
+        {
+          "id": "spo_3",
+          "level": 1,
+          "text": "Sa pikë vlen një shportë e shënuar nga larg vijës së treshit në basketboll?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shportat nga jashtë harkut të treshit vlejnë 3 pikë, ato brenda vlejnë 2, ndërsa goditjet e lira vlejnë 1."
+        },
+        {
+          "id": "spo_4",
+          "level": 1,
+          "text": "Sa minuta zgjat koha e rregullt e një ndeshjeje futbolli (pa shtesa)?",
+          "options": [
+            "60 minuta",
+            "80 minuta",
+            "90 minuta",
+            "100 minuta"
+          ],
+          "correctIndex": 2,
+          "explanation": "Futbolli luhet në dy pjesë nga 45 minuta, pra 90 minuta në kohë të rregullt."
+        },
+        {
+          "id": "spo_5",
+          "level": 2,
+          "text": "Cili vend e fitoi Kupën e Botës në futboll në vitin 2022?",
+          "options": [
+            "Franca",
+            "Brazili",
+            "Gjermania",
+            "Argjentina"
+          ],
+          "correctIndex": 3,
+          "explanation": "Argjentina e fitoi turneun në Katar, duke mundur Francën në penallti pas një finaleje 3-3."
+        },
+        {
+          "id": "spo_6",
+          "level": 2,
+          "text": "Në cilin sport përdoret termi 'ace'?",
+          "options": [
+            "Golf",
+            "Tenis",
+            "Boks",
+            "Çiklizëm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Në tenis, 'ace' është një shërbim aq i fortë ose i saktë sa kundërshtari nuk arrin ta prekë fare."
+        },
+        {
+          "id": "spo_7",
+          "level": 2,
+          "text": "Sa sete duhen fituar zakonisht për të fituar një ndeshje volejbolli standard?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1,
+          "explanation": "Në volejboll zakonisht luhet me sistemin 'më i miri nga 5 sete', ku fiton ekipi i parë që arrin 3 sete."
+        },
+        {
+          "id": "spo_8",
+          "level": 2,
+          "text": "Çfarë tregon kartoni i verdhë në futboll?",
+          "options": [
+            "Përjashtim të menjëhershëm nga ndeshja",
+            "Paralajmërim zyrtar për lojtarin",
+            "Goditje këndi për kundërshtarin",
+            "Ndërprerje përfundimtare të ndeshjes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kartoni i verdhë është paralajmërim; dy kartonë të verdhë në të njëjtën ndeshje kthehen në karton të kuq dhe përjashtim."
+        },
+        {
+          "id": "spo_9",
+          "level": 3,
+          "text": "Sa lojtarë të një ekipi basketbolli janë njëkohësisht në fushë?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "11"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në basketboll çdo ekip ka 5 lojtarë në fushë, ndërsa të tjerët presin në stol për zëvendësim."
+        },
+        {
+          "id": "spo_10",
+          "level": 3,
+          "text": "Sa kilometra është gjatësia zyrtare e një maratone?",
+          "options": [
+            "21,097 km",
+            "42,195 km",
+            "50 km",
+            "10 km"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maratona është 42,195 km. Gjysmëmaratona është saktësisht gjysma e kësaj, 21,0975 km."
+        },
+        {
+          "id": "spo_11",
+          "level": 3,
+          "text": "Cili vend priti Kupën e Botës në futboll në vitin 2018?",
+          "options": [
+            "Katari",
+            "Brazili",
+            "Gjermania",
+            "Rusia"
+          ],
+          "correctIndex": 3,
+          "explanation": "Kupa e Botës 2018 u mbajt në Rusi dhe e fitoi Franca. Katari e priti në vitin 2022."
+        },
+        {
+          "id": "spo_12",
+          "level": 3,
+          "text": "Sa disiplina atletike përfshin dekatloni?",
+          "options": [
+            "5",
+            "7",
+            "10",
+            "12"
+          ],
+          "correctIndex": 2,
+          "explanation": "Dekatloni përbëhet nga 10 disiplina që zhvillohen gjatë dy ditëve dhe teston shpejtësinë, forcën dhe qëndrueshmërinë."
+        },
+        {
+          "id": "spo_13",
+          "level": 4,
+          "text": "Sa herë e ka fituar Brazili Kupën e Botës në futboll?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Brazili është vendi më i suksesshëm me 5 tituj: 1958, 1962, 1970, 1994 dhe 2002."
+        },
+        {
+          "id": "spo_14",
+          "level": 4,
+          "text": "Sa lojtarë ka një ekip volejbolli në fushë?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "correctIndex": 1,
+          "explanation": "Në volejboll çdo ekip ka 6 lojtarë në fushë, që rrotullohen pas çdo pike të fituar në shërbim."
+        },
+        {
+          "id": "spo_15",
+          "level": 4,
+          "text": "Në cilin vit u mbajtën Lojërat Olimpike të para moderne dhe në cilin qytet?",
+          "options": [
+            "1896, Athinë",
+            "1900, Paris",
+            "1912, Stokholm",
+            "1924, Paris"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lojërat Olimpike moderne filluan në Athinë në vitin 1896, duke ringjallur traditën e Greqisë antike."
+        },
+        {
+          "id": "spo_16",
+          "level": 4,
+          "text": "Sa rrathë ka simboli olimpik?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pesë rrathët e ndërlidhur përfaqësojnë pesë kontinentet e bashkuara nga sporti."
+        },
+        {
+          "id": "spo_17",
+          "level": 5,
+          "text": "Në cilin sport përdoren termat 'birdie' dhe 'bogey'?",
+          "options": [
+            "Golf",
+            "Tenis",
+            "Bejsboll",
+            "Stërvitje me peshë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Në golf 'birdie' është një goditje nën normën e vrimës, ndërsa 'bogey' është një mbi normë."
+        },
+        {
+          "id": "spo_18",
+          "level": 5,
+          "text": "Sa pikë vlen një 'try' në regbi union?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "correctIndex": 2,
+          "explanation": "Një 'try' vlen 5 pikë, dhe pas tij ekipi merr mundësinë e një goditjeje shtesë me vlerë 2 pikë."
+        },
+        {
+          "id": "spo_19",
+          "level": 5,
+          "text": "Sa është gjatësia e një pisine olimpike?",
+          "options": [
+            "25 metra",
+            "50 metra",
+            "75 metra",
+            "100 metra"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pisina olimpike është 50 metra e gjatë, ndërsa ajo 'e shkurtër' është 25 metra."
+        },
+        {
+          "id": "spo_20",
+          "level": 5,
+          "text": "Cili sport luhet në Wimbledon?",
+          "options": [
+            "Golf",
+            "Kriket",
+            "Tenis",
+            "Regbi"
+          ],
+          "correctIndex": 2,
+          "explanation": "Wimbledon është turneu më i vjetër i tenisit dhe luhet në fusha me bar në Londër."
+        },
+        {
+          "id": "spo_21",
+          "level": 6,
+          "text": "Kush mban rekordin botëror të 100 metrave për meshkuj me 9,58 sekonda?",
+          "options": [
+            "Carl Lewis",
+            "Usain Bolt",
+            "Justin Gatlin",
+            "Tyson Gay"
+          ],
+          "correctIndex": 1,
+          "explanation": "Usain Bolt e vendosi këtë rekord në vitin 2009 në Berlin dhe ai nuk është thyer ende."
+        },
+        {
+          "id": "spo_22",
+          "level": 6,
+          "text": "Sa minuta zgjat një çerek në NBA?",
+          "options": [
+            "10",
+            "12",
+            "15",
+            "20"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ndeshja në NBA ka 4 çerekë nga 12 minuta, pra 48 minuta kohë efektive."
+        },
+        {
+          "id": "spo_23",
+          "level": 6,
+          "text": "Cili klub ka fituar më shumë tituj të Ligës së Kampionëve të UEFA-s?",
+          "options": [
+            "Barcelona",
+            "AC Milan",
+            "Real Madrid",
+            "Bayern Munich"
+          ],
+          "correctIndex": 2,
+          "explanation": "Real Madrid mban rekordin me shumë më tepër tituj se çdo klub tjetër evropian."
+        },
+        {
+          "id": "spo_24",
+          "level": 6,
+          "text": "Në cilin vit u mbajt Kupa e Botës e parë në futboll?",
+          "options": [
+            "1930",
+            "1934",
+            "1950",
+            "1958"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kupa e parë e Botës u mbajt në Uruguaj më 1930 dhe e fitoi vendi pritës."
+        },
+        {
+          "id": "spo_25",
+          "level": 1,
+          "text": "Çfarë ngjyre ka kartoni që shkakton përjashtim të lojtarit në futboll?",
+          "options": [
+            "E verdhë",
+            "E kuqe",
+            "Jeshile",
+            "Blu"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kartoni i kuq do të thotë që lojtari del menjëherë nga loja dhe ekipi mbetet me një më pak."
+        },
+        {
+          "id": "spo_26",
+          "level": 1,
+          "text": "Me çfarë luhet badmintoni?",
+          "options": [
+            "Top të madh",
+            "Raketë dhe volan",
+            "Shkop dhe disk",
+            "Rrjetë dhe koshi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Badmintoni luhet me raketë të lehtë dhe një volan (topth me pupla ose plastikë)."
+        },
+        {
+          "id": "spo_27",
+          "level": 2,
+          "text": "Në cilin sport garohet për Kupën Davis?",
+          "options": [
+            "Golf",
+            "Tenis",
+            "Rugby",
+            "Notim"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kupa Davis është turneu kryesor ndërkombëtar i tenisit për ekipe kombëtare."
+        },
+        {
+          "id": "spo_28",
+          "level": 2,
+          "text": "Sa pikë vlen një gjuajtje e lirë në basketboll?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gjuajtjet e lira, pas një faulli, vlejnë 1 pikë secila."
+        },
+        {
+          "id": "spo_29",
+          "level": 3,
+          "text": "Cili vend e fitoi Kupën e Botës në futboll në vitin 2014?",
+          "options": [
+            "Brazili",
+            "Gjermania",
+            "Spanja",
+            "Argjentina"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gjermania e fitoi finalen me Argjentinën 1-0 në Maracana, në Brazil."
+        },
+        {
+          "id": "spo_30",
+          "level": 3,
+          "text": "Në cilin qytet u mbajtën Lojërat Olimpike të verës të vitit 2012?",
+          "options": [
+            "Londër",
+            "Pekin",
+            "Athinë",
+            "Rio de Zhaneiro"
+          ],
+          "correctIndex": 0,
+          "explanation": "Londra u bë qyteti i parë që priti Lojërat Olimpike të verës tri herë."
+        },
+        {
+          "id": "spo_31",
+          "level": 4,
+          "text": "Cili është arti marcial tradicional kombëtar i Japonisë që lidhet me mundjen e rëndë?",
+          "options": [
+            "Sumo",
+            "Kung-fu",
+            "Taekwondo",
+            "Kapoeira"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sumo është sport tradicional japonez ku garuesit përpiqen ta nxjerrin kundërshtarin nga rrethi."
+        },
+        {
+          "id": "spo_32",
+          "level": 4,
+          "text": "Sa lojtarë ka një ekip regbi union në fushë?",
+          "options": [
+            "11",
+            "13",
+            "15",
+            "18"
+          ],
+          "correctIndex": 2,
+          "explanation": "Në regbi union çdo ekip ka 15 lojtarë, kurse në regbi league ka 13."
+        },
+        {
+          "id": "spo_33",
+          "level": 5,
+          "text": "Sa lojëra duhen fituar për të fituar një set në tenis (zakonisht, me diferencë)?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1,
+          "explanation": "Një set fitohet zakonisht me 6 lojëra dhe diferencë prej të paktën 2, ose përmes një tie-break."
+        },
+        {
+          "id": "spo_34",
+          "level": 5,
+          "text": "Në cilin sport garohet Tour de France?",
+          "options": [
+            "Çiklizëm",
+            "Vrapim",
+            "Kanotazh",
+            "Ski"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tour de France është gara më e njohur e çiklizmit rrugor, me etapa nëpër Francë."
+        },
+        {
+          "id": "spo_35",
+          "level": 6,
+          "text": "Në cilin vit u mbajtën Lojërat Olimpike të verës në Pekin?",
+          "options": [
+            "2004",
+            "2008",
+            "2012",
+            "2016"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pekini priti Lojërat në gusht 2008."
+        },
+        {
+          "id": "spo_36",
+          "level": 6,
+          "text": "Cili futbollist ka fituar më shumë herë Topin e Artë?",
+          "options": [
+            "Cristiano Ronaldo",
+            "Lionel Messi",
+            "Michel Platini",
+            "Johan Cruyff"
+          ],
+          "correctIndex": 1,
+          "explanation": "Messi ka fituar më shumë Topa Ari se çdo futbollist tjetër."
+        }
+      ]
+    },
+    {
+      "id": "histori",
+      "title": "Histori",
+      "emoji": "🏛️",
+      "description": "Nga Skënderbeu te pavarësia dhe historia botërore",
+      "colorHex": "#FF9100",
+      "questions": [
+        {
+          "id": "hist_1",
+          "level": 1,
+          "text": "Në cilin vit u shpall pavarësia e Shqipërisë?",
+          "options": [
+            "1878",
+            "1912",
+            "1920",
+            "1944"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pavarësia u shpall më 28 nëntor 1912, nën udhëheqjen e Ismail Qemalit."
+        },
+        {
+          "id": "hist_2",
+          "level": 1,
+          "text": "Kush është Heroi Kombëtar i shqiptarëve?",
+          "options": [
+            "Ali Pashë Tepelena",
+            "Skënderbeu",
+            "Ismail Qemali",
+            "Naim Frashëri"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gjergj Kastrioti Skënderbeu udhëhoqi rezistencën shqiptare kundër Perandorisë Osmane në shekullin XV."
+        },
+        {
+          "id": "hist_3",
+          "level": 1,
+          "text": "Në cilin qytet u shpall pavarësia e Shqipërisë?",
+          "options": [
+            "Tiranë",
+            "Vlorë",
+            "Shkodër",
+            "Durrës"
+          ],
+          "correctIndex": 1,
+          "explanation": "Flamuri u ngrit në Vlorë dhe aty u mbajt Kuvendi që shpalli pavarësinë."
+        },
+        {
+          "id": "hist_4",
+          "level": 1,
+          "text": "Cili qytetërim ndërtoi piramidat e Gizës?",
+          "options": [
+            "Romakët",
+            "Grekët",
+            "Egjiptianët e lashtë",
+            "Persianët"
+          ],
+          "correctIndex": 2,
+          "explanation": "Piramidat e Gizës u ndërtuan nga Egjipti i lashtë, si varre për faraonët, mijëra vjet më parë."
+        },
+        {
+          "id": "hist_5",
+          "level": 2,
+          "text": "Në cilin vit filloi Lufta e Dytë Botërore?",
+          "options": [
+            "1914",
+            "1939",
+            "1945",
+            "1929"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lufta filloi më 1 shtator 1939, kur Gjermania sulmoi Poloninë, dhe përfundoi në vitin 1945."
+        },
+        {
+          "id": "hist_6",
+          "level": 2,
+          "text": "Në cilin vit ra Muri i Berlinit?",
+          "options": [
+            "1979",
+            "1985",
+            "1989",
+            "1999"
+          ],
+          "correctIndex": 2,
+          "explanation": "Muri ra më 9 nëntor 1989, duke shënuar fundin e ndarjes së Berlinit dhe hapin drejt ribashkimit të Gjermanisë."
+        },
+        {
+          "id": "hist_7",
+          "level": 2,
+          "text": "Kush udhëhoqi ekspeditën që arriti në Amerikë në vitin 1492?",
+          "options": [
+            "Vasco da Gama",
+            "Magelani",
+            "Kristofor Kolombi",
+            "Marko Polo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kristofor Kolombi lundroi me urdhër të Spanjës dhe arriti në ishujt e Karaibeve."
+        },
+        {
+          "id": "hist_8",
+          "level": 2,
+          "text": "Cili kuvend e shpalli Tiranën kryeqytet të Shqipërisë në vitin 1920?",
+          "options": [
+            "Kongresi i Manastirit",
+            "Kuvendi i Lushnjës",
+            "Lidhja e Prizrenit",
+            "Kongresi i Përmetit"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kuvendi i Lushnjës (janar 1920) e caktoi Tiranën kryeqytet të përkohshëm dhe krijoi një qeveri kombëtare."
+        },
+        {
+          "id": "hist_9",
+          "level": 3,
+          "text": "Në cilin vit u mbajt Kongresi i Manastirit, që miratoi alfabetin e njësuar shqip?",
+          "options": [
+            "1878",
+            "1908",
+            "1912",
+            "1920"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kongresi i Manastirit (nëntor 1908) vendosi përdorimin e alfabetit latin me 36 shkronja."
+        },
+        {
+          "id": "hist_10",
+          "level": 3,
+          "text": "Në cilin vit u themelua Lidhja Shqiptare e Prizrenit?",
+          "options": [
+            "1878",
+            "1881",
+            "1908",
+            "1912"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lidhja e Prizrenit u krijua më 10 qershor 1878 për të mbrojtur trojet shqiptare nga ndarja."
+        },
+        {
+          "id": "hist_11",
+          "level": 3,
+          "text": "Kush konsiderohet perandori i parë i Romës?",
+          "options": [
+            "Jul Cezari",
+            "Neroni",
+            "Augusti",
+            "Trajani"
+          ],
+          "correctIndex": 2,
+          "explanation": "Augusti (Oktaviani) u bë perandori i parë në vitin 27 p.e.s. Jul Cezari nuk mbajti kurrë titullin perandor."
+        },
+        {
+          "id": "hist_12",
+          "level": 3,
+          "text": "Në cilin vit u zhvillua Beteja e Waterloo-s, ku u mund Napoleoni?",
+          "options": [
+            "1789",
+            "1805",
+            "1815",
+            "1848"
+          ],
+          "correctIndex": 2,
+          "explanation": "Beteja e Waterloo-s u zhvillua më 18 qershor 1815 dhe shënoi fundin përfundimtar të sundimit të Napoleonit."
+        },
+        {
+          "id": "hist_13",
+          "level": 4,
+          "text": "Në cilin vit ra Perandoria Romake e Perëndimit?",
+          "options": [
+            "410",
+            "476",
+            "800",
+            "1054"
+          ],
+          "correctIndex": 1,
+          "explanation": "Në vitin 476 u rrëzua perandori i fundit i Perëndimit, Romulus Augustuli, dhe zakonisht kjo datë shënon fillimin e Mesjetës."
+        },
+        {
+          "id": "hist_14",
+          "level": 4,
+          "text": "Në cilin vit filloi Revolucioni Francez?",
+          "options": [
+            "1776",
+            "1789",
+            "1799",
+            "1815"
+          ],
+          "correctIndex": 1,
+          "explanation": "Revolucioni filloi në vitin 1789 me rënien e Bastijes dhe solli parimet e lirisë, barazisë dhe vëllazërisë."
+        },
+        {
+          "id": "hist_15",
+          "level": 4,
+          "text": "Kush ishte kryeministri i parë i Shqipërisë së pavarur?",
+          "options": [
+            "Ahmet Zogu",
+            "Fan Noli",
+            "Ismail Qemali",
+            "Esad Pashë Toptani"
+          ],
+          "correctIndex": 2,
+          "explanation": "Ismail Qemali udhëhoqi qeverinë e parë të Vlorës, e formuar pas shpalljes së pavarësisë më 1912."
+        },
+        {
+          "id": "hist_16",
+          "level": 4,
+          "text": "Cila betejë e vitit 1389 është e lidhur me Kosovën dhe Ballkanin?",
+          "options": [
+            "Beteja e Kosovës",
+            "Beteja e Lepantos",
+            "Beteja e Varnës",
+            "Beteja e Mohaçit"
+          ],
+          "correctIndex": 0,
+          "explanation": "Beteja e Kosovës (1389) u zhvillua midis koalicionit ballkanik dhe osmanëve dhe ka ndikuar thellë në historinë e rajonit."
+        },
+        {
+          "id": "hist_17",
+          "level": 5,
+          "text": "Kush e themeloi Perandorinë Mongole në shekullin XIII?",
+          "options": [
+            "Atila",
+            "Timur Leng",
+            "Genghis Khan",
+            "Kubilai Khan"
+          ],
+          "correctIndex": 2,
+          "explanation": "Genghis Khan bashkoi fiset mongole rreth vitit 1206 dhe krijoi perandorinë më të madhe të njëpasnjëshme tokësore."
+        },
+        {
+          "id": "hist_18",
+          "level": 5,
+          "text": "Cili traktat i dha fund zyrtarisht Luftës së Parë Botërore me Gjermaninë?",
+          "options": [
+            "Traktati i Versajës",
+            "Traktati i Vjenës",
+            "Traktati i Berlinit",
+            "Traktati i Londrës"
+          ],
+          "correctIndex": 0,
+          "explanation": "Traktati i Versajës u nënshkrua më 1919 dhe i vuri Gjermanisë kushte të rënda territoriale dhe financiare."
+        },
+        {
+          "id": "hist_19",
+          "level": 5,
+          "text": "Në cilin vit u shpall Shqipëria Republikë për herë të parë?",
+          "options": [
+            "1912",
+            "1920",
+            "1925",
+            "1939"
+          ],
+          "correctIndex": 2,
+          "explanation": "Në janar 1925 Asambleja Kushtetuese e shpalli Shqipërinë Republikë dhe Ahmet Zogu u zgjodh president."
+        },
+        {
+          "id": "hist_20",
+          "level": 5,
+          "text": "Kush u shpall Mbret i shqiptarëve në vitin 1928?",
+          "options": [
+            "Ismail Qemali",
+            "Ahmet Zogu (Zogu I)",
+            "Fan Noli",
+            "Vilhelm Vidi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ahmet Zogu u shpall Mbret i shqiptarëve më 1928 dhe sundoi deri në pushtimin italian të vitit 1939."
+        },
+        {
+          "id": "hist_21",
+          "level": 6,
+          "text": "Cila luftë zgjati nga viti 1337 deri më 1453 mes Anglisë dhe Francës?",
+          "options": [
+            "Lufta e Trëndafilave",
+            "Lufta Njëqindvjeçare",
+            "Lufta e Tridhjetë Vjetëve",
+            "Lufta e Kërkimit"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lufta Njëqindvjeçare zgjati në fakt 116 vjet, me ndërprerje, dhe në të spikati Zhana d'Ark."
+        },
+        {
+          "id": "hist_22",
+          "level": 6,
+          "text": "Në cilin vit e pushtuan osmanët Kostandinopojën?",
+          "options": [
+            "1389",
+            "1453",
+            "1492",
+            "1571"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mehmeti II e pushtoi qytetin më 29 maj 1453, duke i dhënë fund Perandorisë Bizantine."
+        },
+        {
+          "id": "hist_23",
+          "level": 6,
+          "text": "Në cilin vit u çlirua Shqipëria nga pushtimi nazifashist?",
+          "options": [
+            "1941",
+            "1943",
+            "1944",
+            "1946"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tirana u çlirua më 17 nëntor 1944 dhe i gjithë vendi deri më 29 nëntor 1944."
+        },
+        {
+          "id": "hist_24",
+          "level": 6,
+          "text": "Cili ishte udhëheqësi sovjetik gjatë Luftës së Dytë Botërore?",
+          "options": [
+            "Lenin",
+            "Stalin",
+            "Hrushov",
+            "Brezhnev"
+          ],
+          "correctIndex": 1,
+          "explanation": "Josif Stalin drejtoi Bashkimin Sovjetik në luftë dhe vendi pësoi humbje njerëzore shumë të mëdha."
+        },
+        {
+          "id": "hist_25",
+          "level": 1,
+          "text": "Cili është simboli kryesor në flamurin e Shqipërisë?",
+          "options": [
+            "Shqiponja dykrenore",
+            "Dielli",
+            "Luani",
+            "Ylli"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shqiponja e zezë dykrenore mbi sfond të kuq është simboli i flamurit shqiptar."
+        },
+        {
+          "id": "hist_26",
+          "level": 1,
+          "text": "Cili popull i lashtë banonte në territorin e Shqipërisë së sotme?",
+          "options": [
+            "Ilirët",
+            "Vikingët",
+            "Hunët",
+            "Keltët"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ilirët banonin në Ballkanin Perëndimor dhe shumë studiues i konsiderojnë paraardhës të shqiptarëve."
+        },
+        {
+          "id": "hist_27",
+          "level": 2,
+          "text": "Kush ishte Aleksandri i Madh?",
+          "options": [
+            "Mbret maqedonas që ndërtoi një perandori të gjerë",
+            "Perandor romak",
+            "Faraon egjiptian",
+            "Udhëtar kinez"
+          ],
+          "correctIndex": 0,
+          "explanation": "Aleksandri i Madh, mbret i Maqedonisë, pushtoi Persinë dhe arriti deri në Indi para vdekjes në vitin 323 p.e.s."
+        },
+        {
+          "id": "hist_28",
+          "level": 2,
+          "text": "Cila perandori ndërtoi Koloseun?",
+          "options": [
+            "Perandoria Romake",
+            "Perandoria Bizantine",
+            "Perandoria Osmane",
+            "Perandoria Persiane"
+          ],
+          "correctIndex": 0,
+          "explanation": "Koloseu u ndërtua në Romë nga perandorët Flavianë rreth viteve 70–80 e.s."
+        },
+        {
+          "id": "hist_29",
+          "level": 3,
+          "text": "Në cilin vit u zhvillua zbarkimi i parë i njeriut në Hënë (Apollo 11)?",
+          "options": [
+            "1961",
+            "1969",
+            "1975",
+            "1981"
+          ],
+          "correctIndex": 1,
+          "explanation": "Neil Armstrong dhe Buzz Aldrin shkelën në Hënë më 20 korrik 1969."
+        },
+        {
+          "id": "hist_30",
+          "level": 3,
+          "text": "Në cilin vit Kosova shpalli pavarësinë?",
+          "options": [
+            "1999",
+            "2004",
+            "2008",
+            "2012"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kosova shpalli pavarësinë më 17 shkurt 2008."
+        },
+        {
+          "id": "hist_31",
+          "level": 4,
+          "text": "Kush ishte Napoleon Bonaparti?",
+          "options": [
+            "Perandor francez dhe komandant ushtarak",
+            "Mbret anglez",
+            "Filozof gjerman",
+            "Shkencëtar italian"
+          ],
+          "correctIndex": 0,
+          "explanation": "Napoleoni u bë perandor i francezëve në vitin 1804 dhe ndryshoi hartën e Evropës."
+        },
+        {
+          "id": "hist_32",
+          "level": 4,
+          "text": "Në cilin vit u mbajt Kongresi i Berlinit, që rishikoi Traktatin e San Stefanos?",
+          "options": [
+            "1856",
+            "1878",
+            "1895",
+            "1912"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kongresi i Berlinit (1878) ndau territore të Ballkanit dhe ishte një nga shkaqet e themelimit të Lidhjes së Prizrenit."
+        },
+        {
+          "id": "hist_33",
+          "level": 5,
+          "text": "Çfarë ishte Lufta e Ftohtë?",
+          "options": [
+            "Tension politik dhe ushtarak midis SHBA-së dhe BRSS-së",
+            "Luftë në Antarktidë",
+            "Luftë e vitit 1800",
+            "Luftë për naftën në Arktik"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lufta e Ftohtë (rreth 1947–1991) ishte rivalitet pa luftë të drejtpërdrejtë midis dy superfuqive."
+        },
+        {
+          "id": "hist_34",
+          "level": 5,
+          "text": "Në cilin qytet japonez u hodh bomba e parë atomike në luftë?",
+          "options": [
+            "Tokio",
+            "Hiroshima",
+            "Osaka",
+            "Kioto"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hiroshima u godit më 6 gusht 1945 dhe Nagasaki tri ditë më vonë."
+        },
+        {
+          "id": "hist_35",
+          "level": 6,
+          "text": "Në cilin vit u shpërbë Bashkimi Sovjetik?",
+          "options": [
+            "1985",
+            "1989",
+            "1991",
+            "1999"
+          ],
+          "correctIndex": 2,
+          "explanation": "BRSS u shpërbë në dhjetor 1991 dhe nga ajo dolën 15 shtete të pavarura."
+        },
+        {
+          "id": "hist_36",
+          "level": 6,
+          "text": "Në cilin vit u nënshkrua Marrëveshja e Dejtonit për Bosnjën?",
+          "options": [
+            "1991",
+            "1995",
+            "1999",
+            "2001"
+          ],
+          "correctIndex": 1,
+          "explanation": "Marrëveshja e Dejtonit (1995) i dha fund luftës në Bosnjë dhe Hercegovinë."
+        }
+      ]
+    },
+    {
+      "id": "shkence",
+      "title": "Shkencë",
+      "emoji": "🔬",
+      "description": "Fizikë, kimi, biologji dhe hapësirë",
+      "colorHex": "#FF4081",
+      "questions": [
+        {
+          "id": "shk_1",
+          "level": 1,
+          "text": "Cili planet njihet si “Planeti i Kuq”?",
+          "options": [
+            "Venusi",
+            "Marsi",
+            "Jupiteri",
+            "Merkuri"
+          ],
+          "correctIndex": 1,
+          "explanation": "Marsi duket i kuq sepse sipërfaqja e tij përmban shumë oksid hekuri, domethënë ndryshk."
+        },
+        {
+          "id": "shk_2",
+          "level": 1,
+          "text": "Cila është formula kimike e ujit?",
+          "options": [
+            "CO2",
+            "O2",
+            "H2O",
+            "NaCl"
+          ],
+          "correctIndex": 2,
+          "explanation": "Uji përbëhet nga dy atome hidrogjeni (H) dhe një atom oksigjeni (O)."
+        },
+        {
+          "id": "shk_3",
+          "level": 1,
+          "text": "Sa planete ka Sistemi Diellor?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sistemi Diellor ka 8 planete. Plutoni është klasifikuar si planet xhuxh që nga viti 2006."
+        },
+        {
+          "id": "shk_4",
+          "level": 1,
+          "text": "Cili organ i trupit pompon gjakun?",
+          "options": [
+            "Mushkëritë",
+            "Zemra",
+            "Veshkat",
+            "Mëlçia"
+          ],
+          "correctIndex": 1,
+          "explanation": "Zemra është një muskul që pompon gjakun në të gjithë trupin, duke shpërndarë oksigjen dhe lëndë ushqyese."
+        },
+        {
+          "id": "shk_5",
+          "level": 2,
+          "text": "Cilin gaz thithin bimët gjatë fotosintezës?",
+          "options": [
+            "Oksigjenin",
+            "Azotin",
+            "Dioksidin e karbonit",
+            "Hidrogjenin"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bimët marrin dioksid karboni dhe ujë dhe, me ndihmën e dritës, prodhojnë sheqer dhe çlirojnë oksigjen."
+        },
+        {
+          "id": "shk_6",
+          "level": 2,
+          "text": "Sa është afërsisht shpejtësia e dritës në vakum?",
+          "options": [
+            "300 000 km/s",
+            "30 000 km/s",
+            "3 000 km/s",
+            "3 000 000 km/s"
+          ],
+          "correctIndex": 0,
+          "explanation": "Drita udhëton me rreth 300 000 kilometra në sekondë. Për këtë arsye drita e Diellit arrin te Toka për rreth 8 minuta."
+        },
+        {
+          "id": "shk_7",
+          "level": 2,
+          "text": "Cili element kimik ka simbolin Fe?",
+          "options": [
+            "Fluori",
+            "Hekuri",
+            "Fosfori",
+            "Franciumi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fe vjen nga emri latin “ferrum” dhe është simboli i hekurit."
+        },
+        {
+          "id": "shk_8",
+          "level": 2,
+          "text": "Cila është njësia e forcës në sistemin ndërkombëtar SI?",
+          "options": [
+            "Xhuli",
+            "Vati",
+            "Njutoni",
+            "Paskali"
+          ],
+          "correctIndex": 2,
+          "explanation": "Forca matet në njuton (N). Një njuton është forca që i jep masës 1 kg nxitim 1 m/s²."
+        },
+        {
+          "id": "shk_9",
+          "level": 3,
+          "text": "Kush formuloi ligjin e gravitetit universal?",
+          "options": [
+            "Albert Ajnshtajni",
+            "Isak Njutoni",
+            "Galileo Galilei",
+            "Nikola Tesla"
+          ],
+          "correctIndex": 1,
+          "explanation": "Isak Njutoni tregoi se e njëjta forcë që bën mollën të bjerë e mban edhe Hënën në orbitë rreth Tokës."
+        },
+        {
+          "id": "shk_10",
+          "level": 3,
+          "text": "Në cilën pjesë të qelizës shtazore ndodhet ADN-ja kryesore?",
+          "options": [
+            "Në bërthamë",
+            "Në membranë",
+            "Në ribozome",
+            "Në citoplazmë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Te qelizat eukariote (si ato të njeriut) ADN-ja ruhet kryesisht në bërthamë, e mbrojtur nga një membranë."
+        },
+        {
+          "id": "shk_11",
+          "level": 3,
+          "text": "Sa është pH-ja e një tretësire neutrale, si uji i pastër, në 25°C?",
+          "options": [
+            "0",
+            "5",
+            "7",
+            "14"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shkalla pH shkon nga 0 në 14. Nën 7 janë acidet, mbi 7 bazat dhe 7 është neutrale."
+        },
+        {
+          "id": "shk_12",
+          "level": 3,
+          "text": "Cili është gazi më i bollshëm në atmosferën e Tokës?",
+          "options": [
+            "Oksigjeni",
+            "Azoti",
+            "Dioksidi i karbonit",
+            "Argoni"
+          ],
+          "correctIndex": 1,
+          "explanation": "Azoti përbën rreth 78% të ajrit, ndërsa oksigjeni rreth 21%."
+        },
+        {
+          "id": "shk_13",
+          "level": 4,
+          "text": "Cili është organi më i madh i trupit të njeriut?",
+          "options": [
+            "Mëlçia",
+            "Truri",
+            "Lëkura",
+            "Zorrët"
+          ],
+          "correctIndex": 2,
+          "explanation": "Lëkura është organi më i madh dhe e mbron trupin nga infeksionet, e rregullon temperaturën dhe na jep ndjesinë e prekjes."
+        },
+        {
+          "id": "shk_14",
+          "level": 4,
+          "text": "Cili planet njihet për unazat e tij të dukshme dhe të gjera?",
+          "options": [
+            "Marsi",
+            "Saturni",
+            "Merkuri",
+            "Venusi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Saturni ka unaza të mëdha të përbëra kryesisht nga akulli dhe copëza shkëmbi."
+        },
+        {
+          "id": "shk_15",
+          "level": 4,
+          "text": "Në çfarë njësie matet rryma elektrike?",
+          "options": [
+            "Volt",
+            "Om",
+            "Amper",
+            "Vat"
+          ],
+          "correctIndex": 2,
+          "explanation": "Rryma elektrike matet në amper (A). Voltazhi matet në volt, rezistenca në om dhe fuqia në vat."
+        },
+        {
+          "id": "shk_16",
+          "level": 4,
+          "text": "Çfarë është fotoni?",
+          "options": [
+            "Grimca e një drite",
+            "Lloj atomi",
+            "Pjesë e qelizës",
+            "Njësi e energjisë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fotoni është grimca elementare e dritës dhe e rrezatimit elektromagnetik në përgjithësi."
+        },
+        {
+          "id": "shk_17",
+          "level": 5,
+          "text": "Sa kromozome ka një qelizë normale trupore e njeriut?",
+          "options": [
+            "23",
+            "44",
+            "46",
+            "48"
+          ],
+          "correctIndex": 2,
+          "explanation": "Qelizat trupore njerëzore kanë 46 kromozome, të organizuara në 23 çifte."
+        },
+        {
+          "id": "shk_18",
+          "level": 5,
+          "text": "Cili element kimik ka numrin atomik 1?",
+          "options": [
+            "Heliumi",
+            "Hidrogjeni",
+            "Oksigjeni",
+            "Karboni"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hidrogjeni është elementi më i thjeshtë dhe më i bollshëm në univers, me një proton në bërthamë."
+        },
+        {
+          "id": "shk_19",
+          "level": 5,
+          "text": "Cili është Ligji i Tretë i Njutonit?",
+          "options": [
+            "Trupi në prehje mbetet në prehje",
+            "Forca = masa × nxitimi",
+            "Çdo veprim ka një kundërveprim të barabartë dhe të kundërt",
+            "Energjia nuk humbet kurrë"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kur shtyn një mur, edhe muri të shtyn ty me të njëjtën forcë, por në drejtim të kundërt."
+        },
+        {
+          "id": "shk_20",
+          "level": 5,
+          "text": "Cila grupgjak (grup i gjakut) quhet dhurues universal?",
+          "options": [
+            "A+",
+            "AB+",
+            "B-",
+            "O negative (O−)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Gjaku O negativ mund t'u jepet pothuajse të gjithëve në raste urgjente, sepse nuk ka antigjenë A, B ose Rh."
+        },
+        {
+          "id": "shk_21",
+          "level": 6,
+          "text": "Sa është afërsisht shpejtësia e zërit në ajër në temperaturë dhome?",
+          "options": [
+            "34 m/s",
+            "343 m/s",
+            "3 430 m/s",
+            "300 000 km/s"
+          ],
+          "correctIndex": 1,
+          "explanation": "Zëri udhëton me rreth 343 m/s në ajër. Drita është shumë herë më e shpejtë, ndaj shohim rrufenë para se ta dëgjojmë gjëmimin."
+        },
+        {
+          "id": "shk_22",
+          "level": 6,
+          "text": "Cila është roli kryesor i mitokondrisë në qelizë?",
+          "options": [
+            "Ruan ADN-në",
+            "Prodhon energji (ATP)",
+            "Prodhon proteina",
+            "Mbron qelizën"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mitokondria quhet 'qendra e energjisë' e qelizës sepse prodhon ATP, molekulën që furnizon qelizën me energji."
+        },
+        {
+          "id": "shk_23",
+          "level": 6,
+          "text": "Kush zbuloi penicilinën?",
+          "options": [
+            "Louis Pasteur",
+            "Alexander Fleming",
+            "Robert Koch",
+            "Marie Curie"
+          ],
+          "correctIndex": 1,
+          "explanation": "Alexander Fleming e zbuloi penicilinën më 1928 dhe ajo u bë antibiotiku i parë i përdorur gjerësisht."
+        },
+        {
+          "id": "shk_24",
+          "level": 6,
+          "text": "Cila teori shpjegon fillimin e universit nga një gjendje shumë e nxehtë dhe e dendur?",
+          "options": [
+            "Teoria e Evolucionit",
+            "Teoria e Big Bang-ut",
+            "Teoria e Relativitetit të Veçantë",
+            "Teoria Qelizore"
+          ],
+          "correctIndex": 1,
+          "explanation": "Teoria e Big Bang-ut thotë se universi filloi të zgjerohej para rreth 13,8 miliardë vjetësh dhe vazhdon të zgjerohet."
+        },
+        {
+          "id": "shk_25",
+          "level": 1,
+          "text": "Cili është ylli më i afërt me Tokën?",
+          "options": [
+            "Siriusi",
+            "Dielli",
+            "Polaris",
+            "Alfa Centauri"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dielli është ylli ynë dhe ndodhet rreth 150 milionë km nga Toka."
+        },
+        {
+          "id": "shk_26",
+          "level": 1,
+          "text": "Sa këmbë ka një merimangë?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Merimangat janë arakninide dhe kanë 8 këmbë, ndryshe nga insektet që kanë 6."
+        },
+        {
+          "id": "shk_27",
+          "level": 2,
+          "text": "Cili është sateliti natyror i Tokës?",
+          "options": [
+            "Fobosi",
+            "Hëna",
+            "Titani",
+            "Evropa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hëna rrotullohet rreth Tokës dhe shkakton baticat dhe zbaticat e oqeaneve."
+        },
+        {
+          "id": "shk_28",
+          "level": 2,
+          "text": "Cilin gaz thithim për të marrë frymë?",
+          "options": [
+            "Oksigjenin",
+            "Heliumin",
+            "Azotin",
+            "Hidrogjenin"
+          ],
+          "correctIndex": 0,
+          "explanation": "Qelizat tona përdorin oksigjenin për të prodhuar energji."
+        },
+        {
+          "id": "shk_29",
+          "level": 3,
+          "text": "Cili metal është i lëngshëm në temperaturë dhome?",
+          "options": [
+            "Hekuri",
+            "Merkuri",
+            "Alumini",
+            "Bakri"
+          ],
+          "correctIndex": 1,
+          "explanation": "Merkuri (zhiva) është i vetmi metal i lëngshëm në kushte normale dhe është helmues."
+        },
+        {
+          "id": "shk_30",
+          "level": 3,
+          "text": "Sa kocka ka afërsisht trupi i një të rrituri?",
+          "options": [
+            "106",
+            "206",
+            "306",
+            "406"
+          ],
+          "correctIndex": 1,
+          "explanation": "Një i rritur ka 206 kocka. Bebet kanë më shumë, pasi disa bashkohen me kohën."
+        },
+        {
+          "id": "shk_31",
+          "level": 4,
+          "text": "Çfarë është ADN-ja?",
+          "options": [
+            "Molekula që ruan informacionin gjenetik",
+            "Lloj vitamine",
+            "Organ i trupit",
+            "Gaz i atmosferës"
+          ],
+          "correctIndex": 0,
+          "explanation": "ADN-ja përmban 'udhëzuesin' për zhvillimin dhe funksionimin e organizmave të gjallë."
+        },
+        {
+          "id": "shk_32",
+          "level": 4,
+          "text": "Cili planet është më afër Diellit?",
+          "options": [
+            "Venusi",
+            "Merkuri",
+            "Toka",
+            "Marsi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Merkuri është planeti më i afërt dhe më i vogël i Sistemit Diellor."
+        },
+        {
+          "id": "shk_33",
+          "level": 5,
+          "text": "Cili është simboli kimik i arit?",
+          "options": [
+            "Ag",
+            "Au",
+            "Fe",
+            "Gd"
+          ],
+          "correctIndex": 1,
+          "explanation": "Au vjen nga fjala latine 'aurum' që do të thotë ar."
+        },
+        {
+          "id": "shk_34",
+          "level": 5,
+          "text": "Cila vitaminë prodhohet në lëkurë me ndikimin e dritës së diellit?",
+          "options": [
+            "Vitamina C",
+            "Vitamina D",
+            "Vitamina B12",
+            "Vitamina K"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lëkura prodhon vitaminën D kur ekspozohet në rrezet UVB të diellit."
+        },
+        {
+          "id": "shk_35",
+          "level": 6,
+          "text": "Kush propozoi teorinë e relativitetit?",
+          "options": [
+            "Isak Njutoni",
+            "Albert Ajnshtajni",
+            "Niels Bohr",
+            "Stephen Hawking"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ajnshtajni publikoi relativitetin e veçantë në vitin 1905 dhe atë të përgjithshëm në vitin 1915."
+        },
+        {
+          "id": "shk_36",
+          "level": 6,
+          "text": "Cila grimcë e atomit ka ngarkesë negative?",
+          "options": [
+            "Protoni",
+            "Neutroni",
+            "Elektroni",
+            "Fotoni"
+          ],
+          "correctIndex": 2,
+          "explanation": "Elektronet lëvizin rreth bërthamës dhe ngarkesa e tyre është negative."
+        }
+      ]
+    },
+    {
+      "id": "gjeografi",
+      "title": "Gjeografi",
+      "emoji": "🌍",
+      "description": "Kryeqytete, oqeane, male dhe shtete të botës",
+      "colorHex": "#00B0FF",
+      "questions": [
+        {
+          "id": "gje_1",
+          "level": 1,
+          "text": "Cili është kryeqyteti i Shqipërisë?",
+          "options": [
+            "Durrësi",
+            "Tirana",
+            "Shkodra",
+            "Vlora"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tirana është kryeqyteti dhe qyteti më i madh i Shqipërisë."
+        },
+        {
+          "id": "gje_2",
+          "level": 1,
+          "text": "Cili është oqeani më i madh në botë?",
+          "options": [
+            "Oqeani Atlantik",
+            "Oqeani Indian",
+            "Oqeani Paqësor",
+            "Oqeani Arktik"
+          ],
+          "correctIndex": 2,
+          "explanation": "Oqeani Paqësor është më i madhi dhe më i thelli në Tokë, duke mbuluar rreth një të tretën e sipërfaqes së saj."
+        },
+        {
+          "id": "gje_3",
+          "level": 1,
+          "text": "Cili është kryeqyteti i Kosovës?",
+          "options": [
+            "Prizreni",
+            "Peja",
+            "Prishtina",
+            "Gjakova"
+          ],
+          "correctIndex": 2,
+          "explanation": "Prishtina është kryeqyteti dhe qendra kryesore administrative, kulturore dhe ekonomike e Kosovës."
+        },
+        {
+          "id": "gje_4",
+          "level": 1,
+          "text": "Në cilin kontinent ndodhet Egjipti?",
+          "options": [
+            "Azi",
+            "Afrikë",
+            "Evropë",
+            "Amerikë e Jugut"
+          ],
+          "correctIndex": 1,
+          "explanation": "Pjesa më e madhe e Egjiptit ndodhet në Afrikën Verilindore, ndërsa Gadishulli i Sinait lidhet me Azinë."
+        },
+        {
+          "id": "gje_5",
+          "level": 2,
+          "text": "Cili është mali më i lartë mbi nivelin e detit në botë?",
+          "options": [
+            "K2",
+            "Mont Blanc",
+            "Mali Everest",
+            "Kilimanxharo"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mali Everest në vargmalin e Himalajeve është maja më e lartë mbi nivelin e detit, me rreth 8 848 metra."
+        },
+        {
+          "id": "gje_6",
+          "level": 2,
+          "text": "Cili shtet ka sipërfaqen më të madhe tokësore në botë?",
+          "options": [
+            "Kanadaja",
+            "Kina",
+            "SHBA",
+            "Rusia"
+          ],
+          "correctIndex": 3,
+          "explanation": "Rusia është shteti më i madh për nga sipërfaqja, duke u shtrirë në Evropën Lindore dhe Azinë Veriore."
+        },
+        {
+          "id": "gje_7",
+          "level": 2,
+          "text": "Cili lumë përshkon kryeqytetin e Hungarisë, Budapestin?",
+          "options": [
+            "Danubi",
+            "Rini",
+            "Sena",
+            "Drini"
+          ],
+          "correctIndex": 0,
+          "explanation": "Lumi Danub ndan Budapestin në dy pjesë historike: Buda (në perëndim) dhe Pesta (në lindje)."
+        },
+        {
+          "id": "gje_8",
+          "level": 2,
+          "text": "Cili është liqeni më i madh natyror në Shqipëri?",
+          "options": [
+            "Liqeni i Ohrit",
+            "Liqeni i Shkodrës",
+            "Liqeni i Prespës",
+            "Liqeni i Fierzës"
+          ],
+          "correctIndex": 1,
+          "explanation": "Liqeni i Shkodrës është liqeni më i madh në Gadishullin Ballkanik dhe ndahet mes Shqipërisë dhe Malit të Zi."
+        },
+        {
+          "id": "gje_9",
+          "level": 3,
+          "text": "Cila ngushticë ndan Evropën nga Afrika në pjesën më të ngushtë?",
+          "options": [
+            "Ngushtica e Bosforit",
+            "Ngushtica e Gjibraltarit",
+            "Ngushtica e Hormuzit",
+            "Ngushtica e Beringut"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ngushtica e Gjibraltarit lidh Oqeanin Atlantik me Detin Mesdhe dhe ndan Spanjën nga Maroku me rreth 14 km në pikën më të ngushtë."
+        },
+        {
+          "id": "gje_10",
+          "level": 3,
+          "text": "Cili është kryeqyteti i Australisë?",
+          "options": [
+            "Sidnej",
+            "Melburn",
+            "Kanbera",
+            "Pert"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kanbera (Canberra) është kryeqyteti i Australisë, e zgjedhur si kompromis mes Sidnejt dhe Melburnit."
+        },
+        {
+          "id": "gje_11",
+          "level": 3,
+          "text": "Cila është shkretëtira e nxehtë më e madhe në botë?",
+          "options": [
+            "Gobi",
+            "Kalahari",
+            "Saharaja",
+            "Atakama"
+          ],
+          "correctIndex": 2,
+          "explanation": "Saharaja në Afrikën Veriore është shkretëtira e nxehtë më e madhe në botë, me sipërfaqe rreth 9 milionë km²."
+        },
+        {
+          "id": "gje_12",
+          "level": 3,
+          "text": "Cili det laget bregdetin perëndimor të Shqipërisë, në veri?",
+          "options": [
+            "Deti i Zi",
+            "Deti Adriatik",
+            "Deti Baltik",
+            "Deti i Kuq"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bregdeti i Shqipërisë laget nga Deti Adriatik në veri/perëndim dhe nga Deti Jon në jugperëndim."
+        },
+        {
+          "id": "gje_13",
+          "level": 4,
+          "text": "Cili është lumi më i gjatë që rrjedh tërësisht në Evropë?",
+          "options": [
+            "Danubi",
+            "Vollga",
+            "Reni",
+            "Sena"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vollga ka gjatësi rreth 3 500 km dhe derdhet në Detin Kaspik."
+        },
+        {
+          "id": "gje_14",
+          "level": 4,
+          "text": "Cili është kryeqyteti i Turqisë?",
+          "options": [
+            "Stambolli",
+            "Ankaraja",
+            "Izmiri",
+            "Bursa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ankaraja është kryeqyteti i Turqisë, ndërsa Stambolli është qyteti më i madh."
+        },
+        {
+          "id": "gje_15",
+          "level": 4,
+          "text": "Cili është kryeqyteti i Maqedonisë së Veriut?",
+          "options": [
+            "Shkupi",
+            "Manastiri",
+            "Tetova",
+            "Ohri"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shkupi është kryeqyteti dhe qyteti më i madh i Maqedonisë së Veriut."
+        },
+        {
+          "id": "gje_16",
+          "level": 4,
+          "text": "Cili është liqeni më i thellë në botë?",
+          "options": [
+            "Liqeni Superior",
+            "Liqeni Viktoria",
+            "Liqeni Bajkal",
+            "Liqeni i Ohrit"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bajkali në Siberi ka thellësi mbi 1 600 metra dhe përmban rreth 20% të ujit të ëmbël të lëngshëm në Tokë."
+        },
+        {
+          "id": "gje_17",
+          "level": 5,
+          "text": "Në cilin shtet ndodhet qyteti antik Maçu Piçu?",
+          "options": [
+            "Meksikë",
+            "Peru",
+            "Kili",
+            "Kolumbi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maçu Piçu është qytet i perandorisë Inka dhe ndodhet në Andet, në Peru."
+        },
+        {
+          "id": "gje_18",
+          "level": 5,
+          "text": "Cili lumë konsiderohet më i gjati në Afrikë?",
+          "options": [
+            "Kongo",
+            "Nigeri",
+            "Nili",
+            "Zambezi"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nili gjatë rreth 6 650 km dhe rrjedh nga jugu në veri, deri në Detin Mesdhe."
+        },
+        {
+          "id": "gje_19",
+          "level": 5,
+          "text": "Cili është shteti më i vogël në botë?",
+          "options": [
+            "Monako",
+            "Vatikani",
+            "San Marino",
+            "Lihtenshtajni"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vatikani ka sipërfaqe rreth 0,44 km² dhe ndodhet brenda qytetit të Romës."
+        },
+        {
+          "id": "gje_20",
+          "level": 5,
+          "text": "Cili vargmal ndan Evropën nga Azia në Rusi?",
+          "options": [
+            "Alpet",
+            "Uralet",
+            "Karpatet",
+            "Pirenejtë"
+          ],
+          "correctIndex": 1,
+          "explanation": "Uralet shtrihen nga veriu në jug dhe konsiderohen kufiri natyror mes Evropës dhe Azisë."
+        },
+        {
+          "id": "gje_21",
+          "level": 6,
+          "text": "Cila është pika më e ulët tokësore në Tokë?",
+          "options": [
+            "Lugina e Vdekjes",
+            "Shpella e Mamutit",
+            "Bregu i Detit të Vdekur",
+            "Depresioni i Kaspikut"
+          ],
+          "correctIndex": 2,
+          "explanation": "Bregu i Detit të Vdekur ndodhet rreth 430 metra nën nivelin e detit."
+        },
+        {
+          "id": "gje_22",
+          "level": 6,
+          "text": "Cili është ishulli më i madh në botë (pa llogaritur kontinentet)?",
+          "options": [
+            "Madagaskari",
+            "Borneo",
+            "Grenlanda",
+            "Sumatra"
+          ],
+          "correctIndex": 2,
+          "explanation": "Grenlanda ka sipërfaqe rreth 2,1 milionë km² dhe është territor autonom i Danimarkës."
+        },
+        {
+          "id": "gje_23",
+          "level": 6,
+          "text": "Cili është kryeqyteti i Kanadasë?",
+          "options": [
+            "Toronto",
+            "Vankuver",
+            "Otava",
+            "Montreal"
+          ],
+          "correctIndex": 2,
+          "explanation": "Otava është kryeqyteti i Kanadasë, edhe pse Toronto është qyteti më i madh."
+        },
+        {
+          "id": "gje_24",
+          "level": 6,
+          "text": "Cili është mali më i lartë në Shqipëri?",
+          "options": [
+            "Jezerca",
+            "Korabi",
+            "Tomorri",
+            "Çika"
+          ],
+          "correctIndex": 1,
+          "explanation": "Maja e Korabit, në kufi me Maqedoninë e Veriut, është më e larta në Shqipëri me rreth 2 764 metra."
+        },
+        {
+          "id": "gje_25",
+          "level": 1,
+          "text": "Në cilin kontinent ndodhet Shqipëria?",
+          "options": [
+            "Azi",
+            "Evropë",
+            "Afrikë",
+            "Amerikë"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shqipëria ndodhet në Evropën Juglindore, në Gadishullin Ballkanik."
+        },
+        {
+          "id": "gje_26",
+          "level": 1,
+          "text": "Cili oqean ndodhet mes Evropës dhe Amerikës?",
+          "options": [
+            "Oqeani Indian",
+            "Oqeani Atlantik",
+            "Oqeani Arktik",
+            "Oqeani Paqësor"
+          ],
+          "correctIndex": 1,
+          "explanation": "Oqeani Atlantik ndan Evropën dhe Afrikën nga Amerikat."
+        },
+        {
+          "id": "gje_27",
+          "level": 2,
+          "text": "Cili është kryeqyteti i Italisë?",
+          "options": [
+            "Milano",
+            "Roma",
+            "Napoli",
+            "Torino"
+          ],
+          "correctIndex": 1,
+          "explanation": "Roma është kryeqyteti i Italisë dhe njëherësh qytet me histori mbi 2 700 vjet."
+        },
+        {
+          "id": "gje_28",
+          "level": 2,
+          "text": "Sa kontinente ka Toka sipas modelit më të zakonshëm?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shtatë kontinentet janë: Azia, Afrika, Amerika e Veriut, Amerika e Jugut, Antarktida, Evropa dhe Australia/Oqeania."
+        },
+        {
+          "id": "gje_29",
+          "level": 3,
+          "text": "Cili është kryeqyteti i Gjermanisë?",
+          "options": [
+            "Mynih",
+            "Hamburg",
+            "Berlin",
+            "Frankfurt"
+          ],
+          "correctIndex": 2,
+          "explanation": "Berlini është kryeqyteti dhe qyteti më i madh i Gjermanisë."
+        },
+        {
+          "id": "gje_30",
+          "level": 3,
+          "text": "Në cilin shtet ndodhet Kulla e Pizës?",
+          "options": [
+            "Franca",
+            "Spanja",
+            "Italia",
+            "Greqia"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kulla e pjerrët e Pizës ndodhet në Toskanë, Itali."
+        },
+        {
+          "id": "gje_31",
+          "level": 4,
+          "text": "Cili është kryeqyteti i Japonisë?",
+          "options": [
+            "Kioto",
+            "Tokio",
+            "Osaka",
+            "Nagoja"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tokio është kryeqyteti dhe një nga qytetet më të mëdha në botë."
+        },
+        {
+          "id": "gje_32",
+          "level": 4,
+          "text": "Cili shtet evropian ka formën e një çizmeje?",
+          "options": [
+            "Spanja",
+            "Italia",
+            "Greqia",
+            "Portugalia"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gadishulli Apenin e bën Italinë të ngjajë me çizme."
+        },
+        {
+          "id": "gje_33",
+          "level": 5,
+          "text": "Cili është shteti më i populluar i Afrikës?",
+          "options": [
+            "Egjipti",
+            "Nigeria",
+            "Etiopia",
+            "Afrika e Jugut"
+          ],
+          "correctIndex": 1,
+          "explanation": "Nigeria ka mbi 200 milionë banorë dhe është shteti më i populluar afrikan."
+        },
+        {
+          "id": "gje_34",
+          "level": 5,
+          "text": "Cili lumë rrjedh nëpër Paris?",
+          "options": [
+            "Sena",
+            "Reni",
+            "Loira",
+            "Danubi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sena përshkon Parisin dhe derdhet në Kanalin e Anglisë."
+        },
+        {
+          "id": "gje_35",
+          "level": 6,
+          "text": "Cila është shkretëtira më e madhe në botë, duke përfshirë atë të ftohtë?",
+          "options": [
+            "Saharaja",
+            "Antarktida",
+            "Gobi",
+            "Arabia"
+          ],
+          "correctIndex": 1,
+          "explanation": "Antarktida është shkretëtira më e madhe në botë sepse ka shumë pak reshje."
+        },
+        {
+          "id": "gje_36",
+          "level": 6,
+          "text": "Cila ngushticë lidh Detin e Zi me Detin e Marmarasë?",
+          "options": [
+            "Dardaneli",
+            "Bosfori",
+            "Gjibraltari",
+            "Hormuzi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bosfori kalon nëpër Stamboll dhe e ndan pjesën evropiane nga ajo aziatike."
+        }
+      ]
+    },
+    {
+      "id": "kulture_miks",
+      "title": "Kulturë & Miks",
+      "emoji": "🎭",
+      "description": "Letërsi, art, muzikë dhe pyetje të përziera",
+      "colorHex": "#FFD600",
+      "questions": [
+        {
+          "id": "mik_1",
+          "level": 1,
+          "text": "Kush shkroi romanin e njohur 'Gjenerali i ushtrisë së vdekur'?",
+          "options": [
+            "Ismail Kadare",
+            "Dritëro Agolli",
+            "Faik Konica",
+            "Migjeni"
+          ],
+          "correctIndex": 0,
+          "explanation": "'Gjenerali i ushtrisë së vdekur' është një nga veprat më të njohura të Ismail Kadaresë, e botuar në vitin 1963."
+        },
+        {
+          "id": "mik_2",
+          "level": 1,
+          "text": "Sa ngjyra kryesore ka ylberi klasik?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tradicionalisht ylberi përshkruhet me 7 ngjyra: e kuqe, portokalli, e verdhë, e gjelbër, e kaltër, indigo dhe vjollcë."
+        },
+        {
+          "id": "mik_3",
+          "level": 1,
+          "text": "Cili instrument muzikor ka zakonisht 6 tela në formën e tij standarde?",
+          "options": [
+            "Violina",
+            "Kitara akustike",
+            "Flauti",
+            "Trumpeta"
+          ],
+          "correctIndex": 1,
+          "explanation": "Kitara standarde ka 6 tela, ndërsa violina ka 4 tela."
+        },
+        {
+          "id": "mik_4",
+          "level": 1,
+          "text": "Sa muaj ka një vit kalendarik?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ],
+          "correctIndex": 2,
+          "explanation": "Një vit kalendarik ka 12 muaj."
+        },
+        {
+          "id": "mik_5",
+          "level": 2,
+          "text": "Kush pikturoi veprën e famshme 'Mona Lisa'?",
+          "options": [
+            "Michelangelo",
+            "Leonardo da Vinci",
+            "Rafaelo",
+            "Donatello"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leonardo da Vinci pikturoi 'Mona Lisa'-n gjatë Rilindjes italiane, dhe sot ajo ndodhet në muzeun e Luvrit në Paris."
+        },
+        {
+          "id": "mik_6",
+          "level": 2,
+          "text": "Cili është shkrimtari i njohur anglez që shkroi 'Hamletin' dhe 'Romeo dhe Zhuljeta'?",
+          "options": [
+            "Charles Dickens",
+            "William Shakespeare",
+            "George Orwell",
+            "Oscar Wilde"
+          ],
+          "correctIndex": 1,
+          "explanation": "William Shakespeare (1564–1616) është dramaturgu dhe poeti më i njohur i letërsisë angleze."
+        },
+        {
+          "id": "mik_7",
+          "level": 2,
+          "text": "Në cilën gjuhë shkruante kryesisht shkrimtari shqiptar Migjeni?",
+          "options": [
+            "Shqip",
+            "Italisht",
+            "Frëngjisht",
+            "Anglisht"
+          ],
+          "correctIndex": 0,
+          "explanation": "Millosh Gjergj Nikolla (Migjeni) shkroi poezi dhe proza të njohura në gjuhën shqipe në vitet 1930."
+        },
+        {
+          "id": "mik_8",
+          "level": 2,
+          "text": "Sa minuta ka një orë?",
+          "options": [
+            "30",
+            "45",
+            "60",
+            "100"
+          ],
+          "correctIndex": 2,
+          "explanation": "Një orë ka 60 minuta, dhe çdo minutë ka 60 sekonda."
+        },
+        {
+          "id": "mik_9",
+          "level": 3,
+          "text": "Cili kompozitor i njohur gjerman mbeti pothuajse plotësisht i shurdhër, por kompozoi Simfoninë e 9-të?",
+          "options": [
+            "Wolfgang Amadeus Mozart",
+            "Ludwig van Beethoven",
+            "Johann Sebastian Bach",
+            "Frédéric Chopin"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ludwig van Beethoven humbi dëgjimin gradualisht, por vazhdoi të kompozonte vepra monumentale deri në fund të jetës."
+        },
+        {
+          "id": "mik_10",
+          "level": 3,
+          "text": "Cila është gjuha zyrtare e Brazilit?",
+          "options": [
+            "Spanjishtja",
+            "Portugalishtja",
+            "Anglishtja",
+            "Frëngjishtja"
+          ],
+          "correctIndex": 1,
+          "explanation": "Për shkak të historisë koloniale, gjuha zyrtare e Brazilit është portugalishtja, ndryshe nga shumica e vendeve të Amerikës Latine."
+        },
+        {
+          "id": "mik_11",
+          "level": 3,
+          "text": "Çfarë përfaqëson 'Nëntori' në kalendar?",
+          "options": [
+            "Muajin e 9-të",
+            "Muajin e 10-të",
+            "Muajin e 11-të",
+            "Muajin e 12-të"
+          ],
+          "correctIndex": 2,
+          "explanation": "Nëntori është muaji i 11-të i vitit dhe ka 30 ditë."
+        },
+        {
+          "id": "mik_12",
+          "level": 3,
+          "text": "Cili nga këta NUK është një nga 7 mrekullitë klasike të botës antike?",
+          "options": [
+            "Piramida e madhe e Gizës",
+            "Koloseu i Romës",
+            "Far i Aleksandrisë",
+            "Statuja e Zeusit në Olimpi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Koloseu i Romës është monument i famshëm antik, por nuk bën pjesë te 7 mrekullitë klasike të botës antike."
+        },
+        {
+          "id": "mik_13",
+          "level": 4,
+          "text": "Kush e shkroi epopenë kombëtare 'Lahuta e Malcís'?",
+          "options": [
+            "Gjergj Fishta",
+            "Naim Frashëri",
+            "Fan Noli",
+            "Asdreni"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gjergj Fishta e shkroi 'Lahuta e Malcís', epos që pasqyron luftën e shqiptarëve për liri në fund të shekullit XIX."
+        },
+        {
+          "id": "mik_14",
+          "level": 4,
+          "text": "Kush pikturoi veprën 'Nata me yje'?",
+          "options": [
+            "Claude Monet",
+            "Vincent van Gogh",
+            "Pablo Picasso",
+            "Salvador Dalí"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vincent van Gogh e pikturoi 'Nata me yje' në vitin 1889, duke e parë qiellin nga dritarja e një spitali në Francë."
+        },
+        {
+          "id": "mik_15",
+          "level": 4,
+          "text": "Kush e shkroi romanin 'Don Kishoti'?",
+          "options": [
+            "Miguel de Cervantes",
+            "Lope de Vega",
+            "Victor Hugo",
+            "Dante Alighieri"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cervantes e shkroi 'Don Kishotin' në fillim të shekullit XVII, dhe shpesh konsiderohet romani modern i parë."
+        },
+        {
+          "id": "mik_16",
+          "level": 4,
+          "text": "Çfarë është 'Oscar'?",
+          "options": [
+            "Çmim i kinematografisë",
+            "Çmim i letërsisë",
+            "Çmim i sportit",
+            "Çmim i muzikës klasike"
+          ],
+          "correctIndex": 0,
+          "explanation": "Çmimet Oscar jepen nga Akademia Amerikane e Arteve dhe Shkencave të Filmit për arritje në kinematografi."
+        },
+        {
+          "id": "mik_17",
+          "level": 5,
+          "text": "Kush e shkroi 'Kronikë në gur'?",
+          "options": [
+            "Ismail Kadare",
+            "Dritëro Agolli",
+            "Mitrush Kuteli",
+            "Kasëm Trebeshina"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ismail Kadare e shkroi 'Kronikë në gur', roman për Gjirokastrën gjatë Luftës së Dytë Botërore."
+        },
+        {
+          "id": "mik_18",
+          "level": 5,
+          "text": "Kush e kompozoi operën 'Dasma e Figaros'?",
+          "options": [
+            "Giuseppe Verdi",
+            "Wolfgang Amadeus Mozart",
+            "Richard Wagner",
+            "Antonio Vivaldi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Mozarti e kompozoi 'Dasma e Figaros' në vitin 1786 dhe sot është një nga operat më të luajtura."
+        },
+        {
+          "id": "mik_19",
+          "level": 5,
+          "text": "Kush e shkroi romanin 'Lufta dhe Paqja'?",
+          "options": [
+            "Fjodor Dostojevski",
+            "Lev Tolstoi",
+            "Anton Çehov",
+            "Maksim Gorki"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lev Tolstoi e shkroi 'Luftën dhe Paqen' për jetën në Rusi gjatë luftërave të Napoleonit."
+        },
+        {
+          "id": "mik_20",
+          "level": 5,
+          "text": "Në cilin vend mbahet festivali i famshëm i filmit në Kanë?",
+          "options": [
+            "Italia",
+            "Franca",
+            "Spanja",
+            "Gjermania"
+          ],
+          "correctIndex": 1,
+          "explanation": "Festivali i Kanës mbahet çdo vit në Rivierën Franceze dhe çmimi më i lartë është Palma e Artë."
+        },
+        {
+          "id": "mik_21",
+          "level": 6,
+          "text": "Kush e shkroi 'Zoti i Unazave'?",
+          "options": [
+            "J. K. Rowling",
+            "J. R. R. Tolkien",
+            "George R. R. Martin",
+            "C. S. Lewis"
+          ],
+          "correctIndex": 1,
+          "explanation": "J. R. R. Tolkien e botoi trilogjinë në vitet 1954–1955 dhe ajo e përcaktoi zhanrin modern të fantazisë."
+        },
+        {
+          "id": "mik_22",
+          "level": 6,
+          "text": "Kush e shkroi 'Komedia Hyjnore'?",
+          "options": [
+            "Dante Alighieri",
+            "Petrarka",
+            "Bokaçio",
+            "Tasso"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dante Alighieri e shkroi 'Komedinë Hyjnore' në fillim të shekullit XIV, me pjesët Ferri, Purgatori dhe Parajsa."
+        },
+        {
+          "id": "mik_23",
+          "level": 6,
+          "text": "Cili piktor spanjoll e pikturoi veprën 'Guernica'?",
+          "options": [
+            "Salvador Dalí",
+            "Pablo Picasso",
+            "Francisco Goya",
+            "Joan Miró"
+          ],
+          "correctIndex": 1,
+          "explanation": "Picasso e pikturoi 'Guernica' më 1937 si protestë kundër bombardimit të qytetit baskik gjatë Luftës Civile Spanjolle."
+        },
+        {
+          "id": "mik_24",
+          "level": 6,
+          "text": "Kush e shkroi serinë 'Kronikat e Narnias'?",
+          "options": [
+            "J. R. R. Tolkien",
+            "C. S. Lewis",
+            "Roald Dahl",
+            "Lewis Carroll"
+          ],
+          "correctIndex": 1,
+          "explanation": "C. S. Lewis i botoi shtatë librat e Narnias midis 1950 dhe 1956."
+        },
+        {
+          "id": "mik_25",
+          "level": 1,
+          "text": "Sa ditë ka një javë?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Një javë ka 7 ditë."
+        },
+        {
+          "id": "mik_26",
+          "level": 1,
+          "text": "Çfarë ngjyre fitohet duke përzier të kaltër dhe të verdhë?",
+          "options": [
+            "E gjelbër",
+            "E kuqe",
+            "Portokalli",
+            "Vjollcë"
+          ],
+          "correctIndex": 0,
+          "explanation": "E kaltra dhe e verdha japin ngjyrën e gjelbër."
+        },
+        {
+          "id": "mik_27",
+          "level": 2,
+          "text": "Kush shkroi 'Princi i vogël'?",
+          "options": [
+            "Antoine de Saint-Exupéry",
+            "Victor Hugo",
+            "Jules Verne",
+            "Hans Andersen"
+          ],
+          "correctIndex": 0,
+          "explanation": "Saint-Exupéry e botoi librin më 1943 dhe ai është përkthyer në qindra gjuhë."
+        },
+        {
+          "id": "mik_28",
+          "level": 2,
+          "text": "Sa tela ka violina standarde?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "Violina ka 4 tela të akorduara në intervale të pestës."
+        },
+        {
+          "id": "mik_29",
+          "level": 3,
+          "text": "Cili është çmimi më i njohur në fushën e letërsisë në botë?",
+          "options": [
+            "Oscar",
+            "Nobel",
+            "Grammy",
+            "Pulitzer vetëm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Çmimi Nobel për Letërsi jepet çdo vit për arritje të veçanta në letërsi."
+        },
+        {
+          "id": "mik_30",
+          "level": 3,
+          "text": "Kush e kompozoi 'Katër stinët'?",
+          "options": [
+            "Antonio Vivaldi",
+            "Bach",
+            "Mozart",
+            "Chopin"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vivaldi i kompozoi 'Katër stinët' rreth vitit 1720 si katër koncerte për violinë."
+        },
+        {
+          "id": "mik_31",
+          "level": 4,
+          "text": "Kush pikturoi 'Darka e Fundit'?",
+          "options": [
+            "Michelangelo",
+            "Leonardo da Vinci",
+            "Rafaelo",
+            "Botticelli"
+          ],
+          "correctIndex": 1,
+          "explanation": "Leonardo da Vinci e pikturoi 'Darkën e Fundit' në murin e një manastiri në Milano."
+        },
+        {
+          "id": "mik_32",
+          "level": 4,
+          "text": "Cili shkrimtar shqiptar fitoi çmimin Man Booker International në vitin 2005?",
+          "options": [
+            "Ismail Kadare",
+            "Dritëro Agolli",
+            "Fatos Arapi",
+            "Rexhep Qosja"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ismail Kadare e fitoi çmimin në vitin 2005 për tërësinë e veprës së tij."
+        },
+        {
+          "id": "mik_33",
+          "level": 5,
+          "text": "Kush shkroi romanin '1984'?",
+          "options": [
+            "George Orwell",
+            "Aldous Huxley",
+            "Franz Kafka",
+            "Ernest Hemingway"
+          ],
+          "correctIndex": 0,
+          "explanation": "George Orwell e botoi '1984' në vitin 1949 dhe ai trajton survejimin dhe kontrollin totalitar."
+        },
+        {
+          "id": "mik_34",
+          "level": 5,
+          "text": "Cili është muzeu më i vizituar në botë?",
+          "options": [
+            "Muzeu Britanik",
+            "Luvri",
+            "Hermitazhi",
+            "Muzeu i Prado"
+          ],
+          "correctIndex": 1,
+          "explanation": "Luvri në Paris pret çdo vit miliona vizitorë dhe strehon 'Mona Lisa'-n."
+        },
+        {
+          "id": "mik_35",
+          "level": 6,
+          "text": "Kush shkroi 'Krim dhe ndëshkim'?",
+          "options": [
+            "Lev Tolstoi",
+            "Fjodor Dostojevski",
+            "Anton Çehov",
+            "Nikolai Gogol"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dostojevski e botoi romanin në vitin 1866."
+        },
+        {
+          "id": "mik_36",
+          "level": 6,
+          "text": "Kush e kompozoi veprën 'Bolero'?",
+          "options": [
+            "Maurice Ravel",
+            "Claude Debussy",
+            "Erik Satie",
+            "Georges Bizet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ravel e kompozoi 'Bolero'-n në vitin 1928 si një melodi që përsëritet duke u rritur në intensitet."
+        }
+      ]
+    },
+    {
+      "id": "gjuha_shqipe",
+      "title": "Gjuha Shqipe",
+      "emoji": "📖",
+      "description": "Gramatikë, letërsi dhe fjalë të bukura shqipe",
+      "colorHex": "#1DE9B6",
+      "questions": [
+        {
+          "id": "gjuha_shqipe_1",
+          "level": 1,
+          "text": "Sa shkronja ka alfabeti i gjuhës shqipe?",
+          "options": [
+            "32",
+            "36",
+            "38",
+            "40"
+          ],
+          "correctIndex": 1,
+          "explanation": "Alfabeti shqip ka 36 shkronja, shumë prej të cilave janë dyshkronja si dh, gj, ll, nj, rr, sh, th, xh, zh."
+        },
+        {
+          "id": "gjuha_shqipe_2",
+          "level": 1,
+          "text": "Cila nga këto shkronja është zanore?",
+          "options": [
+            "B",
+            "E",
+            "K",
+            "M"
+          ],
+          "correctIndex": 1,
+          "explanation": "Zanoret e shqipes janë a, e, ë, i, o, u, y."
+        },
+        {
+          "id": "gjuha_shqipe_3",
+          "level": 1,
+          "text": "Cili është shumësi i fjalës 'libër'?",
+          "options": [
+            "Libra",
+            "Librë",
+            "Libërs",
+            "Libëra"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shumësi i 'libër' është 'libra'."
+        },
+        {
+          "id": "gjuha_shqipe_4",
+          "level": 1,
+          "text": "Cila është e kundërta e fjalës 'i madh'?",
+          "options": [
+            "I gjatë",
+            "I vogël",
+            "I fortë",
+            "I ri"
+          ],
+          "correctIndex": 1,
+          "explanation": "'I vogël' është antonimi i 'i madh'."
+        },
+        {
+          "id": "gjuha_shqipe_5",
+          "level": 1,
+          "text": "Cila nga këto fjalë është emër?",
+          "options": [
+            "Vrapoj",
+            "Bukur",
+            "Mal",
+            "Shpejt"
+          ],
+          "correctIndex": 2,
+          "explanation": "Emri tregon qenie ose sende, si mal, lumë, djalë."
+        },
+        {
+          "id": "gjuha_shqipe_6",
+          "level": 1,
+          "text": "Cila nga këto është dyshkronjëshe (digraf) në shqip?",
+          "options": [
+            "B",
+            "Sh",
+            "A",
+            "K"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sh është dyshkronjë dhe jep një tingull të vetëm."
+        },
+        {
+          "id": "gjuha_shqipe_7",
+          "level": 2,
+          "text": "Çfarë tregon folja?",
+          "options": [
+            "Veprim ose gjendje",
+            "Vetëm sende",
+            "Vetëm ngjyra",
+            "Vetëm numra"
+          ],
+          "correctIndex": 0,
+          "explanation": "Folja shpreh veprim (vrapoj), gjendje (fle) ose ndodhi (bie shi)."
+        },
+        {
+          "id": "gjuha_shqipe_8",
+          "level": 2,
+          "text": "Cili është mbiemri te fjalia 'Një dritare e madhe'?",
+          "options": [
+            "Dritare",
+            "Madhe",
+            "Një",
+            "E"
+          ],
+          "correctIndex": 1,
+          "explanation": "'E madhe' e përshkruan emrin 'dritare', ndaj 'madhe' është mbiemër."
+        },
+        {
+          "id": "gjuha_shqipe_9",
+          "level": 2,
+          "text": "Çfarë është sinonimi?",
+          "options": [
+            "Fjalë me kuptim të njëjtë ose shumë të afërt",
+            "Fjalë me kuptim të kundërt",
+            "Fjalë e huaj",
+            "Fjalë që nuk shqiptohet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sinonimet, si 'i bukur' dhe 'i hijshëm', mund të përdoren në vend të njëra-tjetrës."
+        },
+        {
+          "id": "gjuha_shqipe_10",
+          "level": 2,
+          "text": "Cili është sinonim i fjalës 'i bukur'?",
+          "options": [
+            "I shëmtuar",
+            "I hijshëm",
+            "I vogël",
+            "I ftohtë"
+          ],
+          "correctIndex": 1,
+          "explanation": "'I hijshëm' ka kuptim të ngjashëm me 'i bukur'."
+        },
+        {
+          "id": "gjuha_shqipe_11",
+          "level": 2,
+          "text": "Cila shenjë pikësimi vihet në fund të një pyetjeje?",
+          "options": [
+            "Pika",
+            "Pikëçuditja",
+            "Pikëpyetja",
+            "Presja"
+          ],
+          "correctIndex": 2,
+          "explanation": "Pyetjet mbyllen me pikëpyetje."
+        },
+        {
+          "id": "gjuha_shqipe_12",
+          "level": 2,
+          "text": "Cila nga këto shkronja NUK ndodhet në alfabetin shqip?",
+          "options": [
+            "Ç",
+            "Ë",
+            "W",
+            "Q"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shkronja W nuk është pjesë e alfabetit shqip."
+        },
+        {
+          "id": "gjuha_shqipe_13",
+          "level": 3,
+          "text": "Çfarë është antonimi?",
+          "options": [
+            "Fjalë me kuptim të kundërt",
+            "Fjalë me kuptim të njëjtë",
+            "Fjalë e përbërë",
+            "Pjesë e fjalisë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Antonimet janë fjalë të kundërta, si ditë–natë."
+        },
+        {
+          "id": "gjuha_shqipe_14",
+          "level": 3,
+          "text": "Në cilën rasë është fjala 'djalit' te 'Libri i djalit'?",
+          "options": [
+            "Emërore",
+            "Gjinore",
+            "Dhanore",
+            "Kallëzore"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rasa gjinore tregon zotërimin dhe shoqërohet me 'i', 'e', 'të', 'së'."
+        },
+        {
+          "id": "gjuha_shqipe_15",
+          "level": 3,
+          "text": "Sa rasa ka gjuha shqipe?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shqipja ka pesë rasa: emërore, gjinore, dhanore, kallëzore dhe rrjedhore."
+        },
+        {
+          "id": "gjuha_shqipe_16",
+          "level": 3,
+          "text": "Kush e shkroi veprën 'Historia e Skënderbeut' (1508)?",
+          "options": [
+            "Marin Barleti",
+            "Gjon Buzuku",
+            "Frang Bardhi",
+            "Pjetër Bogdani"
+          ],
+          "correctIndex": 0,
+          "explanation": "Marin Barleti, historian nga Shkodra, e shkroi veprën në latinisht."
+        },
+        {
+          "id": "gjuha_shqipe_17",
+          "level": 3,
+          "text": "Çfarë është proverbi?",
+          "options": [
+            "Thënie popullore e shkurtër me mësim",
+            "Lloj poezie me 14 vargje",
+            "Shkronjë e alfabetit",
+            "Pjesë e fjalisë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Proverbat përmbledhin përvojën e popullit, p.sh. 'Fjala e urtë, ari i vjetër'."
+        },
+        {
+          "id": "gjuha_shqipe_18",
+          "level": 3,
+          "text": "Kush e shkroi poemën 'Bagëti e Bujqësia'?",
+          "options": [
+            "Naim Frashëri",
+            "Gjergj Fishta",
+            "Faik Konica",
+            "Migjeni"
+          ],
+          "correctIndex": 0,
+          "explanation": "Naim Frashëri e botoi 'Bagëti e Bujqësia' në vitin 1886."
+        },
+        {
+          "id": "gjuha_shqipe_19",
+          "level": 4,
+          "text": "Kush e shkroi romanin 'Pallati i ëndrrave'?",
+          "options": [
+            "Ismail Kadare",
+            "Dritëro Agolli",
+            "Ndre Mjeda",
+            "Kristo Floqi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Pallati i ëndrrave (1981) është roman i Ismail Kadaresë."
+        },
+        {
+          "id": "gjuha_shqipe_20",
+          "level": 4,
+          "text": "Çfarë është metafora?",
+          "options": [
+            "Figurë stilistike ku një gjë përshkruhet si një tjetër pa fjalën 'si'",
+            "Fjalë me kuptim të kundërt",
+            "Fjalë e përbërë",
+            "Lloj i fjalisë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kur themi 'Ai është luan', metafora shpreh guxim."
+        },
+        {
+          "id": "gjuha_shqipe_21",
+          "level": 4,
+          "text": "Çfarë është rima?",
+          "options": [
+            "Përputhja e tingujve në fund të vargjeve",
+            "Numri i rrokjeve",
+            "Titulli i poezisë",
+            "Lloj proze"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rima i bën vargjet muzikore dhe të lehta për t'u mbajtur mend."
+        },
+        {
+          "id": "gjuha_shqipe_22",
+          "level": 4,
+          "text": "Kush e shkroi poemën 'Baba Tomorri'?",
+          "options": [
+            "Andon Zako Çajupi",
+            "Naim Frashëri",
+            "Fan Noli",
+            "Asdreni"
+          ],
+          "correctIndex": 0,
+          "explanation": "Çajupi, poet i Rilindjes, e shkroi poemën që e kushtoi malit Tomor."
+        },
+        {
+          "id": "gjuha_shqipe_23",
+          "level": 4,
+          "text": "Çfarë është fjala e përbërë?",
+          "options": [
+            "Fjalë e formuar nga dy ose më shumë fjalë",
+            "Fjalë me një rrokje",
+            "Fjalë e huaj",
+            "Fjalë që shqiptohet gjatë"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shembull: 'kryeqytet' formohet nga 'krye' dhe 'qytet'."
+        },
+        {
+          "id": "gjuha_shqipe_24",
+          "level": 4,
+          "text": "Cila është Dita e Alfabetit të Gjuhës Shqipe?",
+          "options": [
+            "28 Nëntor",
+            "22 Nëntor",
+            "7 Mars",
+            "14 Mars"
+          ],
+          "correctIndex": 1,
+          "explanation": "22 Nëntori përkujton Kongresin e Manastirit të vitit 1908."
+        },
+        {
+          "id": "gjuha_shqipe_25",
+          "level": 5,
+          "text": "Kush e shkroi 'Meshari' (1555), librin e parë të shtypur në shqip?",
+          "options": [
+            "Gjon Buzuku",
+            "Frang Bardhi",
+            "Pjetër Budi",
+            "Lekë Matrënga"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gjon Buzuku e botoi 'Meshari' në vitin 1555 dhe ai konsiderohet libri i parë i shtypur në shqip."
+        },
+        {
+          "id": "gjuha_shqipe_26",
+          "level": 5,
+          "text": "Si quhet dialekti verior i shqipes?",
+          "options": [
+            "Toskërishte",
+            "Gegërishte",
+            "Arbërishte",
+            "Çamërishte"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dy dialektet kryesore janë gegërishtja në veri dhe toskërishtja në jug."
+        },
+        {
+          "id": "gjuha_shqipe_27",
+          "level": 5,
+          "text": "Mbi cilin dialekt bazohet kryesisht shqipja standarde?",
+          "options": [
+            "Gegërishten",
+            "Toskërishten",
+            "Arbëreshen",
+            "Arvanitishten"
+          ],
+          "correctIndex": 1,
+          "explanation": "Standardi i shqipes bazohet kryesisht në toskërishten e jugut, me elemente nga gegërishtja."
+        },
+        {
+          "id": "gjuha_shqipe_28",
+          "level": 5,
+          "text": "Në cilin vit u mbajt Kongresi i Drejtshkrimit që vendosi shqipen letrare të njësuar?",
+          "options": [
+            "1908",
+            "1944",
+            "1972",
+            "1990"
+          ],
+          "correctIndex": 2,
+          "explanation": "Kongresi i Drejtshkrimit u mbajt në Tiranë më 1972."
+        },
+        {
+          "id": "gjuha_shqipe_29",
+          "level": 5,
+          "text": "Cilës familje gjuhësh i përket shqipja?",
+          "options": [
+            "Sllave",
+            "Gjermanike",
+            "Indoevropiane",
+            "Finno-ugrike"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shqipja është gjuhë indoevropiane dhe formon një degë më vete."
+        },
+        {
+          "id": "gjuha_shqipe_30",
+          "level": 5,
+          "text": "Çfarë është soneti?",
+          "options": [
+            "Poezi me 14 vargje",
+            "Poezi me 4 vargje",
+            "Lloj romani",
+            "Lloj kënge popullore"
+          ],
+          "correctIndex": 0,
+          "explanation": "Soneti ka 14 vargje me një strukturë rimash të caktuar."
+        },
+        {
+          "id": "gjuha_shqipe_31",
+          "level": 6,
+          "text": "Çfarë studion etimologjia?",
+          "options": [
+            "Prejardhjen e fjalëve",
+            "Rregullat e pikësimit",
+            "Ritmin e vargjeve",
+            "Shqiptimin e tingujve"
+          ],
+          "correctIndex": 0,
+          "explanation": "Etimologjia gjurmon origjinën dhe historinë e fjalëve."
+        },
+        {
+          "id": "gjuha_shqipe_32",
+          "level": 6,
+          "text": "Çfarë vendi zë shqipja në familjen indoevropiane?",
+          "options": [
+            "Degë e vetme më vete",
+            "Pjesë e degës sllave",
+            "Pjesë e degës romane",
+            "Pjesë e degës greke"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shqipja nuk bën pjesë në asnjë degë tjetër, ndaj thuhet se përbën degë të pavarur."
+        },
+        {
+          "id": "gjuha_shqipe_33",
+          "level": 6,
+          "text": "Kush e hartoi fjalorin 'Dictionarium latino-epiroticum' (1635)?",
+          "options": [
+            "Frang Bardhi",
+            "Pjetër Bogdani",
+            "Gjon Buzuku",
+            "Marin Barleti"
+          ],
+          "correctIndex": 0,
+          "explanation": "Frang Bardhi botoi fjalorin latinisht–shqip në Romë më 1635."
+        },
+        {
+          "id": "gjuha_shqipe_34",
+          "level": 6,
+          "text": "Kush e hartoi alfabetin e Stambollit në vitin 1879?",
+          "options": [
+            "Sami Frashëri",
+            "Naim Frashëri",
+            "Konstandin Kristoforidhi",
+            "Jani Vreto"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sami Frashëri e hartoi alfabetin me shkronja latine të përshtatura për shqipen."
+        },
+        {
+          "id": "gjuha_shqipe_35",
+          "level": 6,
+          "text": "Kush e shkroi poemën 'Qerbelaja' (1898)?",
+          "options": [
+            "Naim Frashëri",
+            "Fan Noli",
+            "Gjergj Fishta",
+            "Lasgush Poradeci"
+          ],
+          "correctIndex": 0,
+          "explanation": "Naim Frashëri e shkroi 'Qerbelanë' me temë të një ngjarjeje historike islame."
+        },
+        {
+          "id": "gjuha_shqipe_36",
+          "level": 6,
+          "text": "Çfarë është hiperbola në letërsi?",
+          "options": [
+            "Teprim i qëllimshëm për të theksuar diçka",
+            "Krahasim i thjeshtë",
+            "Përsëritje e një tingulli",
+            "Fjalë me kuptim të kundërt"
+          ],
+          "correctIndex": 0,
+          "explanation": "Shembull: 'të thashë njëqind herë', për të shprehur shumë herë."
+        }
+      ]
+    },
+    {
+      "id": "matematike",
+      "title": "Matematikë",
+      "emoji": "➗",
+      "description": "Numra, gjeometri, algjebër dhe logjikë",
+      "colorHex": "#E040FB",
+      "questions": [
+        {
+          "id": "mat_1",
+          "level": 1,
+          "text": "Sa është 7 × 8?",
+          "options": [
+            "54",
+            "56",
+            "58",
+            "64"
+          ],
+          "correctIndex": 1,
+          "explanation": "7 × 8 = 56. Tabela e shumëzimit është baza e çdo llogaritjeje."
+        },
+        {
+          "id": "mat_2",
+          "level": 1,
+          "text": "Sa është 100 − 37?",
+          "options": [
+            "63",
+            "73",
+            "67",
+            "53"
+          ],
+          "correctIndex": 0,
+          "explanation": "100 − 37 = 63. Mund ta llogaritësh duke hequr 40 (dhe pastaj të shtosh 3 mbrapsht)."
+        },
+        {
+          "id": "mat_3",
+          "level": 1,
+          "text": "Sa brinjë ka një gjashtëkëndësh?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gjashtëkëndëshi ka 6 brinjë dhe 6 kënde, pra emri vjen nga numri 6."
+        },
+        {
+          "id": "mat_4",
+          "level": 1,
+          "text": "Sa është gjysma e 50?",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "15"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gjysma e 50 është 25, sepse 25 + 25 = 50."
+        },
+        {
+          "id": "mat_5",
+          "level": 1,
+          "text": "Cili nga këta numra është çift?",
+          "options": [
+            "7",
+            "13",
+            "18",
+            "21"
+          ],
+          "correctIndex": 2,
+          "explanation": "Një numër është çift kur pjesëtohet me 2 pa mbetje. Numri 18 = 2 × 9."
+        },
+        {
+          "id": "mat_6",
+          "level": 1,
+          "text": "Sa është 12 ÷ 4?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "explanation": "12 ÷ 4 = 3, sepse 4 × 3 = 12."
+        },
+        {
+          "id": "mat_7",
+          "level": 2,
+          "text": "Sa është 15% e 200?",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "correctIndex": 2,
+          "explanation": "10% e 200 është 20 dhe 5% është 10, pra 15% = 30."
+        },
+        {
+          "id": "mat_8",
+          "level": 2,
+          "text": "Sa është perimetri i një katrori me brinjë 6 cm?",
+          "options": [
+            "12 cm",
+            "24 cm",
+            "36 cm",
+            "18 cm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Perimetri është shuma e katër brinjëve: 4 × 6 = 24 cm."
+        },
+        {
+          "id": "mat_9",
+          "level": 2,
+          "text": "Sa është 3² + 4²?",
+          "options": [
+            "14",
+            "25",
+            "49",
+            "7"
+          ],
+          "correctIndex": 1,
+          "explanation": "3² = 9 dhe 4² = 16, pra shuma është 25."
+        },
+        {
+          "id": "mat_10",
+          "level": 2,
+          "text": "Cili është numri më i vogël i thjeshtë?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Numri i thjeshtë ka saktësisht dy pjesëtues: 1 dhe vetveten. Numri 2 është i pari, kurse 1 nuk konsiderohet i thjeshtë."
+        },
+        {
+          "id": "mat_11",
+          "level": 2,
+          "text": "Sa është 1/2 + 1/4?",
+          "options": [
+            "2/6",
+            "3/4",
+            "1/6",
+            "1/8"
+          ],
+          "correctIndex": 1,
+          "explanation": "1/2 = 2/4, ndaj 2/4 + 1/4 = 3/4."
+        },
+        {
+          "id": "mat_12",
+          "level": 2,
+          "text": "Nëse x + 7 = 15, sa është x?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 2,
+          "explanation": "Heqim 7 nga të dyja anët: x = 15 − 7 = 8."
+        },
+        {
+          "id": "mat_13",
+          "level": 3,
+          "text": "Sa është sipërfaqja e një drejtkëndëshi me brinjë 8 cm dhe 5 cm?",
+          "options": [
+            "26 cm²",
+            "35 cm²",
+            "40 cm²",
+            "45 cm²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sipërfaqja = gjatësia × gjerësia = 8 × 5 = 40 cm²."
+        },
+        {
+          "id": "mat_14",
+          "level": 3,
+          "text": "Sa është √144?",
+          "options": [
+            "11",
+            "12",
+            "14",
+            "72"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rrënja katrore e 144 është 12, sepse 12 × 12 = 144."
+        },
+        {
+          "id": "mat_15",
+          "level": 3,
+          "text": "Sa gradë është shuma e këndeve të brendshme të një trekëndëshi?",
+          "options": [
+            "90°",
+            "180°",
+            "270°",
+            "360°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Në çdo trekëndësh shuma e tri këndeve është 180°."
+        },
+        {
+          "id": "mat_16",
+          "level": 3,
+          "text": "Nëse 2x − 5 = 11, sa është x?",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "16"
+          ],
+          "correctIndex": 2,
+          "explanation": "Shtojmë 5: 2x = 16, pastaj pjesëtojmë me 2: x = 8."
+        },
+        {
+          "id": "mat_17",
+          "level": 3,
+          "text": "Sa është 2⁵?",
+          "options": [
+            "10",
+            "16",
+            "25",
+            "32"
+          ],
+          "correctIndex": 3,
+          "explanation": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32."
+        },
+        {
+          "id": "mat_18",
+          "level": 3,
+          "text": "Sa është mesatarja aritmetike e numrave 4, 8 dhe 12?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Shuma është 24 dhe pjesëtohet me 3, pra mesatarja është 8."
+        },
+        {
+          "id": "mat_19",
+          "level": 4,
+          "text": "Sa është sipërfaqja e një rrethi me rreze 3 cm (π ≈ 3,14)?",
+          "options": [
+            "9,42 cm²",
+            "18,84 cm²",
+            "28,26 cm²",
+            "37,68 cm²"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sipërfaqja = π × r² = 3,14 × 9 = 28,26 cm²."
+        },
+        {
+          "id": "mat_20",
+          "level": 4,
+          "text": "Një çmim prej 80 € ulet me 25%. Sa është çmimi i ri?",
+          "options": [
+            "55 €",
+            "60 €",
+            "65 €",
+            "70 €"
+          ],
+          "correctIndex": 1,
+          "explanation": "25% e 80 është 20, pra çmimi i ri është 80 − 20 = 60 €."
+        },
+        {
+          "id": "mat_21",
+          "level": 4,
+          "text": "Në një trekëndësh kënddrejtë katetet janë 6 dhe 8. Sa është hipotenuza?",
+          "options": [
+            "10",
+            "12",
+            "14",
+            "100"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sipas teoremës së Pitagorës: √(6² + 8²) = √100 = 10."
+        },
+        {
+          "id": "mat_22",
+          "level": 4,
+          "text": "Si shkruhet 0,25 si thyesë e thjeshtuar?",
+          "options": [
+            "1/2",
+            "1/4",
+            "1/5",
+            "2/5"
+          ],
+          "correctIndex": 1,
+          "explanation": "0,25 = 25/100, dhe pas thjeshtimit me 25 del 1/4."
+        },
+        {
+          "id": "mat_23",
+          "level": 4,
+          "text": "Cili është faktorizimi i numrit 30 në faktorë të thjeshtë?",
+          "options": [
+            "2 × 3 × 5",
+            "2 × 15",
+            "3 × 10",
+            "5 × 6"
+          ],
+          "correctIndex": 0,
+          "explanation": "30 = 2 × 3 × 5, dhe të tre faktorët janë numra të thjeshtë."
+        },
+        {
+          "id": "mat_24",
+          "level": 4,
+          "text": "Si shkruhet numri 15 në sistemin binar?",
+          "options": [
+            "1010",
+            "1100",
+            "1111",
+            "1001"
+          ],
+          "correctIndex": 2,
+          "explanation": "15 = 8 + 4 + 2 + 1, pra në binar është 1111."
+        },
+        {
+          "id": "mat_25",
+          "level": 5,
+          "text": "Sa është 5! (pesë faktorial)?",
+          "options": [
+            "60",
+            "100",
+            "120",
+            "720"
+          ],
+          "correctIndex": 2,
+          "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120."
+        },
+        {
+          "id": "mat_26",
+          "level": 5,
+          "text": "Cilat janë zgjidhjet e ekuacionit x² − 5x + 6 = 0?",
+          "options": [
+            "1 dhe 6",
+            "2 dhe 3",
+            "−2 dhe −3",
+            "2 dhe −3"
+          ],
+          "correctIndex": 1,
+          "explanation": "Faktorizohet si (x − 2)(x − 3) = 0, pra x = 2 ose x = 3."
+        },
+        {
+          "id": "mat_27",
+          "level": 5,
+          "text": "Sa është log₁₀(1000)?",
+          "options": [
+            "2",
+            "3",
+            "10",
+            "100"
+          ],
+          "correctIndex": 1,
+          "explanation": "Logaritmi tregon fuqinë: 10³ = 1000, pra log₁₀(1000) = 3."
+        },
+        {
+          "id": "mat_28",
+          "level": 5,
+          "text": "Në sa mënyra mund të rreshtohen 3 libra të ndryshëm në një raft?",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "12"
+          ],
+          "correctIndex": 1,
+          "explanation": "Numri i renditjeve është 3! = 3 × 2 × 1 = 6."
+        },
+        {
+          "id": "mat_29",
+          "level": 5,
+          "text": "Sa është probabiliteti që në një zar të rregullt të dalë numër çift?",
+          "options": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "correctIndex": 2,
+          "explanation": "Numrat çift janë 2, 4 dhe 6, pra 3 nga 6 raste të mundshme, dmth 1/2."
+        },
+        {
+          "id": "mat_30",
+          "level": 5,
+          "text": "Sa është shuma e numrave natyrorë nga 1 deri në 100?",
+          "options": [
+            "5000",
+            "5050",
+            "5100",
+            "10100"
+          ],
+          "correctIndex": 1,
+          "explanation": "Formula n(n + 1)/2 jep 100 × 101 / 2 = 5050."
+        },
+        {
+          "id": "mat_31",
+          "level": 6,
+          "text": "Sa është derivati i funksionit f(x) = x²?",
+          "options": [
+            "x",
+            "2x",
+            "x²",
+            "2"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sipas rregullit të fuqisë, derivati i xⁿ është n·xⁿ⁻¹, pra për x² del 2x."
+        },
+        {
+          "id": "mat_32",
+          "level": 6,
+          "text": "Sa është sin(30°)?",
+          "options": [
+            "√3/2",
+            "1/2",
+            "1",
+            "0"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vlera e sinusit të 30° është 1/2, një nga vlerat bazë të trigonometrisë."
+        },
+        {
+          "id": "mat_33",
+          "level": 6,
+          "text": "Sa është integrali i pacaktuar ∫ 2x dx?",
+          "options": [
+            "x² + C",
+            "2x² + C",
+            "x + C",
+            "2 + C"
+          ],
+          "correctIndex": 0,
+          "explanation": "Antiderivati i 2x është x², dhe shtohet konstantja C."
+        },
+        {
+          "id": "mat_34",
+          "level": 6,
+          "text": "Sa është 2⁻³?",
+          "options": [
+            "−8",
+            "−6",
+            "1/8",
+            "1/6"
+          ],
+          "correctIndex": 2,
+          "explanation": "Eksponenti negativ jep të anasjellën: 2⁻³ = 1/2³ = 1/8."
+        },
+        {
+          "id": "mat_35",
+          "level": 6,
+          "text": "Sa diagonale ka një gjashtëkëndësh (konveks)?",
+          "options": [
+            "6",
+            "9",
+            "12",
+            "15"
+          ],
+          "correctIndex": 1,
+          "explanation": "Formula n(n − 3)/2 për n = 6 jep 6 × 3 / 2 = 9."
+        },
+        {
+          "id": "mat_36",
+          "level": 6,
+          "text": "Cili është termi i 10-të i vargut të Fibonaçit 1, 1, 2, 3, 5, 8, ...?",
+          "options": [
+            "34",
+            "55",
+            "89",
+            "144"
+          ],
+          "correctIndex": 1,
+          "explanation": "Vargu vazhdon 13, 21, 34, 55, ku çdo term është shuma e dy të mëparshmëve. Termi i 10-të është 55."
+        }
+      ]
+    }
+  ]
+}

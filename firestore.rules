@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function validPlayer(d) {
+      return d.keys().hasOnly(['nickname', 'totalXp', 'xpByCategory', 'updatedAt'])
+        && d.nickname is string
+        && d.nickname.size() >= 3 && d.nickname.size() <= 16
+        && d.totalXp is int
+        && d.totalXp >= 0 && d.totalXp <= 500000
+        && d.xpByCategory is map
+        && d.updatedAt is timestamp;
+    }
+
+    match /players/{uid} {
+      // Any signed-in (even anonymous) player can read the leaderboard
+      allow read: if request.auth != null;
+
+      // A player can only create and update their own document
+      allow create: if request.auth != null
+                    && request.auth.uid == uid
+                    && validPlayer(request.resource.data);
+
+      // XP can never decrease
+      allow update: if request.auth != null
+                    && request.auth.uid == uid
+                    && validPlayer(request.resource.data)
+                    && request.resource.data.totalXp >= resource.data.totalXp;
+
+      allow delete: if false;
+    }
+  }
+}

@@ -5,6 +5,12 @@ Players pick a category, climb a path of levels, earn XP and compete on an onlin
 
 > Albanian-first app (`com.alkostream.alquiz`). *Aplikacion kuizi edukativ në gjuhën shqipe me tabelë garash online.*
 
+## 📥 Download
+
+[![Download APK](https://img.shields.io/badge/Download-Alquiz_APK_(v1.0.0)-brightgreen?style=for-the-badge&logo=android)](https://github.com/valdro11/Alquiz/releases/download/v1.0.0/alquiz.apk)
+
+Direct link: [Download Alquiz APK (v1.0.0)](https://github.com/valdro11/Alquiz/releases/download/v1.0.0/alquiz.apk)
+
 <!-- Replace with your own screenshots (put files in docs/screenshots) -->
 <p align="center">
   <img src="docs/screenshots/categories.png" width="22%" />
@@ -42,7 +48,6 @@ Players pick a category, climb a path of levels, earn XP and compete on an onlin
 
 ## Project structure
 
-```
 app/src/main/java/com/alkostream/alquiz/
 ├── ads/            # AdMob wrapper, consent (UMP), ad IDs and on/off flag
 ├── data/
@@ -52,7 +57,6 @@ app/src/main/java/com/alkostream/alquiz/
 │   └── repository/ # quiz + leaderboard repositories
 ├── navigation/     # routes and app root
 └── ui/             # theme and screens: categories, levels, quiz, summary, leaderboard, nickname
-```
 
 ## How it works
 

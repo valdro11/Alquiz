@@ -16,7 +16,7 @@ Direct link: [Download Alquiz APK (v1.0.0)](https://github.com/valdro11/Alquiz/r
   <img src="docs/screenshots/categories.jpeg" width="22%" />
   <img src="docs/screenshots/levels.png" width="22%" />
   <img src="docs/screenshots/quiz.png" width="22%" />
-  <img src="docs/screenshots/leaderboard.png" width="22%" />
+  <img src="docs/screenshots/leaderboard.jpeg" width="22%" />
 </p>
 
 ## Features

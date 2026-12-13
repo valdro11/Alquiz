@@ -13,7 +13,7 @@ Direct link: [Download Alquiz APK (v1.0.0)](https://github.com/valdro11/Alquiz/r
 
 <!-- Replace with your own screenshots (put files in docs/screenshots) -->
 <p align="center">
-  <img src="docs/screenshots/categories.png" width="22%" />
+  <img src="docs/screenshots/categories.jpeg" width="22%" />
   <img src="docs/screenshots/levels.png" width="22%" />
   <img src="docs/screenshots/quiz.png" width="22%" />
   <img src="docs/screenshots/leaderboard.png" width="22%" />
